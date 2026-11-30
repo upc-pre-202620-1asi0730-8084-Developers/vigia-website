@@ -1,52 +1,68 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head> 
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title data-i18n="meta.title">Vigía | Trazabilidad de materiales de construcción</title>
-  <meta name="description" data-i18n-content="meta.description" content="Vigía digitaliza la cadena de custodia de materiales de construcción, desde el despacho en almacén hasta la recepción en obra, para detectar faltantes a tiempo." />
-  <meta name="keywords" content="trazabilidad materiales construcción, cadena de custodia, control de despachos, software para constructoras Perú" />
+  <title data-i18n="meta.title">Vigía | Construction materials traceability</title>
+  <meta name="description" data-i18n-content="meta.description" content="Vigía digitizes the chain of custody of construction materials, from warehouse dispatch to site reception, to detect shortages in time." />
+  <meta name="keywords" data-i18n-content="meta.keywords" content="construction materials traceability, chain of custody, dispatch control, software for construction companies Peru" />
   <meta name="author" content="Trazza Labs" />
-  <meta property="og:title" content="Vigía | Trazabilidad de materiales de construcción" />
-  <meta property="og:description" content="Detecta a tiempo los faltantes entre lo despachado y lo recibido en tus obras." />
+  <meta property="og:title" data-i18n-content="meta.title" content="Vigía | Construction materials traceability" />
+  <meta property="og:description" data-i18n-content="meta.ogDescription" content="Detect shortages between what was dispatched and what your sites receive, in time." />
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://upc-pre-202620-1asi0730-8084-developers.github.io/vigia-website/" />
+  <meta property="og:image" content="https://upc-pre-202620-1asi0730-8084-developers.github.io/vigia-website/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_419" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="canonical" href="https://upc-pre-202620-1asi0730-8084-developers.github.io/vigia-website/" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
+
   <!-- ================= HEADER ================= -->
   <header class="site-header" id="top">
     <div class="container header-inner">
-      <a href="#top" class="brand" data-i18n-aria-label="header.brandLabel" aria-label="Vigía — Inicio">
+      <a href="#top" class="brand" data-i18n-aria-label="header.brandLabel" aria-label="Vigía — Home">
         <span class="brand-name">Vigia</span>
-        <span class="brand-tag" data-i18n="brand.tag">CONSTRUYE<br />CON VISIÓN</span>
+        <span class="brand-tag" data-i18n="brand.tag">BUILD<br />WITH VISION</span>
       </a>
 
-      <nav class="main-nav" id="mainNav" data-i18n-aria-label="header.navLabel" aria-label="Navegación principal">
-        <a href="#top" class="nav-link active" data-i18n="nav.home">Inicio</a>
-        <a href="#como-funciona" class="nav-link" data-i18n="nav.how">Cómo funciona</a>
-        <a href="#beneficios" class="nav-link" data-i18n="nav.benefits">Beneficios</a>
-        <a href="#planes" class="nav-link" data-i18n="nav.plans">Planes</a>
-        <a href="#equipo" class="nav-link" data-i18n="nav.team">Equipo</a>
-        <a href="#contacto" class="nav-link" data-i18n="nav.contact">Contacto</a>
+      <nav class="main-nav" id="mainNav" data-i18n-aria-label="header.navLabel" aria-label="Main navigation">
+        <a href="#top" class="nav-link active" data-i18n="nav.home">Home</a>
+        <a href="#como-funciona" class="nav-link" data-i18n="nav.how">How it works</a>
+        <a href="#soluciones" class="nav-link" data-i18n="nav.solutions">Solutions</a>
+        <a href="#beneficios" class="nav-link" data-i18n="nav.benefits">Benefits</a>
+        <a href="#planes" class="nav-link" data-i18n="nav.plans">Plans</a>
+        <a href="#equipo" class="nav-link" data-i18n="nav.team">Team</a>
+        <a href="#contacto" class="nav-link" data-i18n="nav.contact">Contact</a>
+        <a href="https://vigia-frontend-8084.web.app/?v=2.1.0#/iam/sign-in" class="nav-link nav-signin" data-i18n="header.signIn">Sign in</a>
       </nav>
 
       <div class="header-actions">
-        <div class="lang-switch" role="group" data-i18n-aria-label="header.languageLabel" aria-label="Idioma">
-          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
-          <span class="lang-sep">|</span>
-          <button type="button" class="lang-btn active" data-lang="es" aria-pressed="true">ES</button>
+        <div class="lang-switch" role="group" data-i18n-aria-label="header.languageLabel" aria-label="Language">
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+          <span class="lang-sep" aria-hidden="true">|</span>
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
         </div>
-        <a href="https://vigia-frontend-8084.web.app/?v=2.1.0#/iam/sign-in" class="btn btn-outline" data-i18n="header.signIn">Iniciar sesión</a>
-        <button type="button" class="menu-toggle" id="menuToggle" data-i18n-aria-label="header.openMenu" aria-label="Abrir menú" aria-expanded="false">
+        <a href="#contacto" class="btn btn-primary btn-demo" data-i18n="header.demo">Request demo</a>
+        <a href="https://vigia-frontend-8084.web.app/?v=2.1.0#/iam/sign-in" class="btn btn-outline btn-signin" data-i18n="header.signIn">Sign in</a>
+        <button type="button" class="menu-toggle" id="menuToggle" data-i18n-aria-label="header.openMenu" aria-label="Open menu" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
       </div>
     </div>
   </header>
+
+  <main id="main" tabindex="-1">
 
   <!-- ================= HERO ================= -->
   <section class="hero">
@@ -55,58 +71,54 @@
 
     <div class="container hero-inner">
       <div class="hero-copy">
-        <p class="eyebrow" data-i18n="hero.eyebrow">PLATAFORMA PARA CONSTRUCTORAS<br />Y OPERACIONES LOGÍSTICAS EN PERÚ</p>
-        <h1 class="hero-title" data-i18n="hero.title">
-          <span class="ink">Controla tus materiales</span> <span class="accent">desde el almacén hasta la obra</span>
-        </h1>
-        <p class="hero-desc" data-i18n="hero.desc">
-          Vigía centraliza despachos, transporte, recepciones y comparación de materiales
-          para detectar faltantes, diferencias y retrasos a tiempo.
-        </p>
+        <p class="eyebrow" data-i18n="hero.eyebrow">PLATFORM FOR CONSTRUCTION COMPANIES<br />AND LOGISTICS OPERATIONS IN PERU</p>
+        <h1 class="hero-title" data-i18n="hero.title"><span class="ink">Control your materials</span> <span class="accent">from the warehouse to the site</span></h1>
+        <p class="hero-desc" data-i18n="hero.desc">Vigía brings together dispatches, transport, receptions and material comparison to detect shortages, differences and delays in time.</p>
         <div class="hero-cta">
-          <a href="https://vigia-frontend-8084.web.app/?v=2.1.0" class="btn btn-primary" data-i18n="hero.goToApp">Ir a la plataforma <span class="arrow">→</span></a>
-          <a href="#planes" class="btn btn-ghost" data-i18n="hero.seePlans">Ver planes</a>
+          <a href="https://vigia-frontend-8084.web.app/?v=2.1.0" class="btn btn-primary" data-i18n="hero.goToApp">Go to the platform <span class="arrow">→</span></a>
+          <a href="#planes" class="btn btn-ghost" data-i18n="hero.seePlans">See plans</a>
         </div>
+        <p class="hero-segments"><span data-i18n="hero.segments">Find your solution:</span> <a href="#constructoras" data-i18n="hero.segmentConstruction">Construction companies</a> <a href="#logistica" data-i18n="hero.segmentLogistics">Logistics and transport</a></p>
         <ul class="hero-highlights">
-          <li><span class="hh-ico">📦</span><span data-i18n="hero.highlight1">Mayor control<br /><small>en tus proyectos</small></span></li>
-          <li><span class="hh-ico">🕐</span><span data-i18n="hero.highlight2">Menos pérdidas<br /><small>de materiales</small></span></li>
-          <li><span class="hh-ico">📊</span><span data-i18n="hero.highlight3">Obras más eficientes<br /><small>y rentables</small></span></li>
+          <li><span class="hh-ico" aria-hidden="true">📦</span><span data-i18n="hero.highlight1">More control<br /><small>over your projects</small></span></li>
+          <li><span class="hh-ico" aria-hidden="true">🕐</span><span data-i18n="hero.highlight2">Fewer losses<br /><small>of materials</small></span></li>
+          <li><span class="hh-ico" aria-hidden="true">📊</span><span data-i18n="hero.highlight3">More efficient sites<br /><small>and more profitable</small></span></li>
         </ul>
-        <p class="hero-strip"><span class="strip-dash"></span><span data-i18n="strip.trust">TRANSPARENCIA QUE CONSTRUYE CONFIANZA</span></p>
+        <p class="hero-strip"><span class="strip-dash"></span><span data-i18n="strip.trust">TRANSPARENCY THAT BUILDS TRUST</span></p>
       </div>
 
       <div class="hero-visual" aria-hidden="true">
-        <span class="watermark" data-i18n="strip.allPeru">EN TODO EL PERÚ</span>
+        <span class="watermark" data-i18n="strip.allPeru">ALL ACROSS PERU</span>
 
         <div class="laptop">
           <div class="laptop-screen">
             <div class="mockup">
               <aside class="mockup-side">
-                <div class="mockup-brand">Vigia<span data-i18n="brand.tagInline">CONSTRUYE CON VISIÓN</span></div>
+                <div class="mockup-brand">Vigia<span data-i18n="brand.tagInline">BUILD WITH VISION</span></div>
                 <ul class="mockup-menu">
-                  <li class="active" data-i18n="mockup.menuHome">🏠 Inicio</li>
-                  <li data-i18n="mockup.menuProjects">🏗️ Obras</li>
-                  <li data-i18n="mockup.menuMaterials">📦 Materiales</li>
-                  <li data-i18n="mockup.menuDispatches">🚚 Despachos</li>
-                  <li data-i18n="mockup.menuTransport">🚛 Transporte</li>
-                  <li data-i18n="mockup.menuReceptions">📋 Recepciones</li>
-                  <li data-i18n="mockup.menuReports">📈 Reportes</li>
+                  <li class="active" data-i18n="mockup.menuHome">🏠 Home</li>
+                  <li data-i18n="mockup.menuProjects">🏗️ Projects</li>
+                  <li data-i18n="mockup.menuMaterials">📦 Materials</li>
+                  <li data-i18n="mockup.menuDispatches">🚚 Dispatches</li>
+                  <li data-i18n="mockup.menuTransport">🚛 Transport</li>
+                  <li data-i18n="mockup.menuReceptions">📋 Receptions</li>
+                  <li data-i18n="mockup.menuReports">📈 Reports</li>
                 </ul>
               </aside>
               <div class="mockup-main">
                 <div class="mockup-topbar">
-                  <span class="search-box" data-i18n="mockup.search">🔍 Buscar materiales, obras, proveedores…</span>
+                  <span class="search-box" data-i18n="mockup.search">🔍 Search materials, projects, suppliers…</span>
                   <span class="user-chip">🔔 <b>MT</b> <span data-i18n="mockup.user">María Torres · Supervisor</span></span>
                 </div>
-                <h3 class="mockup-h" data-i18n="mockup.title">Materiales</h3>
+                <h3 class="mockup-h" data-i18n="mockup.title">Materials</h3>
                 <table class="mockup-table">
-                  <thead><tr><th data-i18n="mockup.colMaterial">Material</th><th data-i18n="mockup.colReference">Referencia</th><th data-i18n="mockup.colStatus">Estado</th><th data-i18n="mockup.colQuantity">Cantidad</th><th data-i18n="mockup.colSite">Obra</th></tr></thead>
+                  <thead><tr><th data-i18n="mockup.colMaterial">Material</th><th data-i18n="mockup.colReference">Reference</th><th data-i18n="mockup.colStatus">Status</th><th data-i18n="mockup.colQuantity">Quantity</th><th data-i18n="mockup.colSite">Site</th></tr></thead>
                   <tbody>
-                    <tr><td data-i18n="mockup.cement">Cemento Tipo I</td><td>CEM-001</td><td><span class="dot green"></span> <span data-i18n="mockup.inTransit">En tránsito</span></td><td>24 t</td><td>Torre A</td></tr>
-                    <tr><td data-i18n="mockup.steel">Acero corrugado</td><td>ACE-002</td><td><span class="dot amber"></span> <span data-i18n="mockup.inDispatch">En despacho</span></td><td>12 t</td><td>Planta Norte</td></tr>
-                    <tr><td data-i18n="mockup.block">Bloque de concreto</td><td>BLO-003</td><td><span class="dot green"></span> <span data-i18n="mockup.received">Recepcionado</span></td><td data-i18n="mockup.units">5,000 un</td><td>Hospital Central</td></tr>
-                    <tr><td data-i18n="mockup.pipe">Tubería PVC</td><td>TUB-004</td><td><span class="dot amber"></span> <span data-i18n="mockup.inTransit">En tránsito</span></td><td>1,200 m</td><td>Puente Río</td></tr>
-                    <tr><td data-i18n="mockup.sand">Arena gruesa</td><td>ARE-005</td><td><span class="dot green"></span> <span data-i18n="mockup.received">Recepcionado</span></td><td>20 m³</td><td>Residencial Valle</td></tr>
+                    <tr><td data-i18n="mockup.cement">Type I cement</td><td>CEM-001</td><td><span class="dot green"></span> <span data-i18n="mockup.inTransit">In transit</span></td><td>24 t</td><td>Torre A</td></tr>
+                    <tr><td data-i18n="mockup.steel">Corrugated steel</td><td>ACE-002</td><td><span class="dot amber"></span> <span data-i18n="mockup.inDispatch">Being dispatched</span></td><td>12 t</td><td>Planta Norte</td></tr>
+                    <tr><td data-i18n="mockup.block">Concrete block</td><td>BLO-003</td><td><span class="dot green"></span> <span data-i18n="mockup.received">Received</span></td><td data-i18n="mockup.units">5,000 pcs</td><td>Hospital Central</td></tr>
+                    <tr><td data-i18n="mockup.pipe">PVC pipe</td><td>TUB-004</td><td><span class="dot amber"></span> <span data-i18n="mockup.inTransit">In transit</span></td><td>1,200 m</td><td>Puente Río</td></tr>
+                    <tr><td data-i18n="mockup.sand">Coarse sand</td><td>ARE-005</td><td><span class="dot green"></span> <span data-i18n="mockup.received">Received</span></td><td>20 m³</td><td>Residencial Valle</td></tr>
                   </tbody>
                 </table>
               </div>
@@ -116,13 +128,13 @@
         </div>
 
         <div class="flow-cards">
-          <div class="fc"><span>🏢</span><b data-i18n="flow.warehouse">Almacén</b><small data-i18n="flow.warehouseDesc">Control de stock y preparación</small></div>
+          <div class="fc"><span>🏢</span><b data-i18n="flow.warehouse">Warehouse</b><small data-i18n="flow.warehouseDesc">Stock control and preparation</small></div>
           <div class="arrow">→</div>
-          <div class="fc"><span>📄</span><b data-i18n="flow.dispatch">Despacho</b><small data-i18n="flow.dispatchDesc">Generación de guías y verificación</small></div>
+          <div class="fc"><span>📄</span><b data-i18n="flow.dispatch">Dispatch</b><small data-i18n="flow.dispatchDesc">Delivery notes and verification</small></div>
           <div class="arrow">→</div>
-          <div class="fc"><span>🚛</span><b data-i18n="flow.transport">Transporte</b><small data-i18n="flow.transportDesc">Seguimiento en tiempo real</small></div>
+          <div class="fc"><span>🚛</span><b data-i18n="flow.transport">Transport</b><small data-i18n="flow.transportDesc">Real-time tracking</small></div>
           <div class="arrow">→</div>
-          <div class="fc"><span>🏗️</span><b data-i18n="flow.site">Obra</b><small data-i18n="flow.siteDesc">Recepción y comparación</small></div>
+          <div class="fc"><span>🏗️</span><b data-i18n="flow.site">Site</b><small data-i18n="flow.siteDesc">Reception and comparison</small></div>
         </div>
       </div>
     </div>
@@ -135,62 +147,104 @@
     <div class="container">
       <div class="problem-head">
         <div>
-          <p class="eyebrow" data-i18n="problem.eyebrow">EL PROBLEMA QUE RESOLVEMOS</p>
-          <h2 class="section-title" data-i18n="problem.title">Obras con más control, <span class="accent">menos sorpresas</span></h2>
-          <p class="section-desc" data-i18n="problem.desc">
-            La información de un mismo despacho suele quedar distribuida entre documentos,
-            llamadas y mensajes. Vigía centraliza los registros del almacén, transporte y
-            recepción para mantener la trazabilidad de los materiales y facilitar la
-            identificación de discrepancias.
-          </p>
+          <p class="eyebrow" data-i18n="problem.eyebrow">THE PROBLEM WE SOLVE</p>
+          <h2 class="section-title" data-i18n="problem.title">Sites with more control, <span class="accent">fewer surprises</span></h2>
+          <p class="section-desc" data-i18n="problem.desc">Information about a single dispatch is often spread across documents, calls and messages. Vigía centralizes warehouse, transport and reception records to maintain material traceability and make discrepancies easier to identify.</p>
         </div>
-        <p class="side-tag" data-i18n="problem.sideTag">MATERIALES BAJO CONTROL<br />OBRAS QUE AVANZAN</p>
+        <p class="side-tag" data-i18n="problem.sideTag">MATERIALS UNDER CONTROL<br />SITES THAT MOVE FORWARD</p>
       </div>
 
       <div class="problem-cards">
         <article class="p-card">
-          <div class="p-ico">⬢</div>
-          <h3 data-i18n="problem.card1Title">Falta de trazabilidad de materiales</h3>
-          <p data-i18n="problem.card1Desc">Es difícil saber dónde están los materiales y si llegarán a tiempo a la obra.</p>
+          <div class="p-ico" aria-hidden="true">⬢</div>
+          <h3 data-i18n="problem.card1Title">Lack of materials traceability</h3>
+          <p data-i18n="problem.card1Desc">It is hard to know where materials are and whether they will reach the site on time.</p>
         </article>
         <article class="p-card">
-          <div class="p-ico">📋</div>
-          <h3 data-i18n="problem.card2Title">Diferencias entre lo enviado y lo recibido</h3>
-          <p data-i18n="problem.card2Desc">Sin un registro centralizado, ocurren diferencias en cantidades y materiales entre el despacho y lo recibido en obra.</p>
+          <div class="p-ico" aria-hidden="true">📋</div>
+          <h3 data-i18n="problem.card2Title">Differences between what is sent and received</h3>
+          <p data-i18n="problem.card2Desc">Without a central record, quantities and materials differ between the dispatch and what the site receives.</p>
         </article>
         <article class="p-card">
-          <div class="p-ico">⏱</div>
-          <h3 data-i18n="problem.card3Title">Retrasos y problemas difíciles de detectar</h3>
-          <p data-i18n="problem.card3Desc">Los problemas en la cadena logística suelen detectarse tarde, generando retrasos, sobrecostos y paradas en la obra.</p>
+          <div class="p-ico" aria-hidden="true">⏱</div>
+          <h3 data-i18n="problem.card3Title">Delays and problems that are hard to detect</h3>
+          <p data-i18n="problem.card3Desc">Problems in the logistics chain are usually detected late, causing delays, cost overruns and work stoppages.</p>
         </article>
       </div>
 
       <div class="how-block">
-        <p class="eyebrow" data-i18n="how.eyebrow">ASÍ FUNCIONA VIGÍA</p>
-        <h2 class="section-title" data-i18n="how.title">De principio a fin, <span class="accent">todo bajo control</span></h2>
-        <p class="section-desc" data-i18n="how.desc">
-          Vigía centraliza el flujo de materiales, desde el almacén hasta la obra, con trazabilidad, verificación y alertas en tiempo real.
-        </p>
+        <p class="eyebrow" data-i18n="how.eyebrow">HOW VIGÍA WORKS</p>
+        <h2 class="section-title" data-i18n="how.title">From start to finish, <span class="accent">everything under control</span></h2>
+        <p class="section-desc" data-i18n="how.desc">Vigía brings together the flow of materials, from the warehouse to the site, with traceability, verification and real-time alerts.</p>
         <ol class="steps">
-          <li><span class="step-num">1</span><span class="step-ico">🏢</span><b data-i18n="how.step1">Materiales</b><small data-i18n="how.step1Desc">Registra tus materiales en el sistema.</small></li>
-          <li class="step-arrow">→</li>
-          <li><span class="step-num">2</span><span class="step-ico">📋</span><b data-i18n="how.step2">Despacho</b><small data-i18n="how.step2Desc">Genera guías y verifica la salida desde almacén.</small></li>
-          <li class="step-arrow">→</li>
-          <li><span class="step-num">3</span><span class="step-ico">🚛</span><b data-i18n="how.step3">Transporte</b><small data-i18n="how.step3Desc">Haz seguimiento del traslado en tiempo real.</small></li>
-          <li class="step-arrow">→</li>
-          <li><span class="step-num">4</span><span class="step-ico">🏗️</span><b data-i18n="how.step4">Recepción</b><small data-i18n="how.step4Desc">Registra lo recibido en obra con evidencias.</small></li>
-          <li class="step-arrow">→</li>
-          <li><span class="step-num">5</span><span class="step-ico">📊</span><b data-i18n="how.step5">Comparación</b><small data-i18n="how.step5Desc">Vigía compara automáticamente enviado vs. recibido.</small></li>
-          <li class="step-arrow">→</li>
-          <li><span class="step-num">6</span><span class="step-ico">⚠️</span><b data-i18n="how.step6">Problemas</b><small data-i18n="how.step6Desc">Detecta diferencias, retrasos y genera alertas al instante.</small></li>
+          <li><span class="step-num">1</span><span class="step-ico" aria-hidden="true">🏢</span><b data-i18n="how.step1">Materials</b><small data-i18n="how.step1Desc">Register your materials in the system.</small></li>
+          <li class="step-arrow" aria-hidden="true">→</li>
+          <li><span class="step-num">2</span><span class="step-ico" aria-hidden="true">📋</span><b data-i18n="how.step2">Dispatch</b><small data-i18n="how.step2Desc">Create delivery notes and verify the warehouse exit.</small></li>
+          <li class="step-arrow" aria-hidden="true">→</li>
+          <li><span class="step-num">3</span><span class="step-ico" aria-hidden="true">🚛</span><b data-i18n="how.step3">Transport</b><small data-i18n="how.step3Desc">Track the trip in real time.</small></li>
+          <li class="step-arrow" aria-hidden="true">→</li>
+          <li><span class="step-num">4</span><span class="step-ico" aria-hidden="true">🏗️</span><b data-i18n="how.step4">Reception</b><small data-i18n="how.step4Desc">Record what the site receives with evidence.</small></li>
+          <li class="step-arrow" aria-hidden="true">→</li>
+          <li><span class="step-num">5</span><span class="step-ico" aria-hidden="true">📊</span><b data-i18n="how.step5">Comparison</b><small data-i18n="how.step5Desc">Vigía automatically compares sent vs. received.</small></li>
+          <li class="step-arrow" aria-hidden="true">→</li>
+          <li><span class="step-num">6</span><span class="step-ico" aria-hidden="true">⚠️</span><b data-i18n="how.step6">Issues</b><small data-i18n="how.step6Desc">Detect differences and delays and raise alerts instantly.</small></li>
         </ol>
 
         <div class="video-block">
-          <h3 class="video-title" data-i18n="how.videoTitle">Sobre el producto</h3>
+          <h3 class="video-title" data-i18n="how.videoTitle">About the product</h3>
           <div class="video-frame">
-            <iframe src="https://www.youtube.com/embed/RjaLFXTpLvg" data-i18n-title="how.videoFrameTitle" title="Sobre el producto" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <iframe src="https://www.youtube.com/embed/RjaLFXTpLvg" data-i18n-title="how.videoFrameTitle" title="About the product" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SOLUCIONES POR SEGMENTO (LP-02 / LP-03) ================= -->
+  <section class="section segments" id="soluciones" aria-labelledby="segmentsTitle">
+    <div class="container">
+      <p class="eyebrow" data-i18n="segments.eyebrow">SOLUTIONS BY SEGMENT</p>
+      <h2 class="section-title" id="segmentsTitle" data-i18n="segments.title"><span>One record, </span><span class="accent">two points of view</span></h2>
+      <p class="section-desc" data-i18n="segments.desc">The warehouse and the site work on the same dispatch. Vigía gives each team what it needs.</p>
+      <div class="seg-grid">
+        <article class="seg-card" id="constructoras" aria-labelledby="constructorasTitle">
+          <div class="seg-ico" aria-hidden="true">🏗️</div>
+          <h3 id="constructorasTitle" data-i18n="construction.title">For construction and real-estate companies</h3>
+          <p class="seg-intro" data-i18n="construction.intro">For resident engineers and site directors who need to know what really arrived on site.</p>
+          <ul class="seg-list">
+            <li data-i18n="construction.b1">Request materials from your site and follow the status of each order.</li>
+            <li data-i18n="construction.b2">Check what arrived against the delivery guide and compare dispatched and received quantities.</li>
+            <li data-i18n="construction.b3">Report a discrepancy with photo evidence at the moment of reception.</li>
+            <li data-i18n="construction.b4">Follow each case with its history and download a PDF report.</li>
+          </ul>
+          <div class="seg-case">
+            <h4 data-i18n="segments.caseLabel">Use case</h4>
+            <p data-i18n="construction.case">A truck arrives with fewer cement bags than dispatched: you record the received quantity, attach photos and the case stays documented.</p>
+          </div>
+          <div class="seg-actions">
+            <a href="#contacto" class="btn btn-primary" data-segment="CONSTRUCTION" data-i18n="header.demo">Request demo</a>
+            <a href="#planes" class="btn btn-ghost" data-i18n="hero.seePlans">See plans</a>
+          </div>
+        </article>
+        <article class="seg-card" id="logistica" aria-labelledby="logisticaTitle">
+          <div class="seg-ico" aria-hidden="true">🚛</div>
+          <h3 id="logisticaTitle" data-i18n="logistics.title">For logistics, transport and satellite warehouses</h3>
+          <p class="seg-intro" data-i18n="logistics.intro">For warehouse managers and dispatchers who need proof of what left, and how it travelled.</p>
+          <ul class="seg-list">
+            <li data-i18n="logistics.b1">Assemble the load and record its net weight, with an alert when it is out of tolerance.</li>
+            <li data-i18n="logistics.b2">Issue the digital delivery guide before the truck is authorized to leave.</li>
+            <li data-i18n="logistics.b3">Follow the trip with GPS positions, geofences and route deviation alerts.</li>
+            <li data-i18n="logistics.b4">Answer claims with the weighing record, the guide and the trip history.</li>
+          </ul>
+          <div class="seg-case">
+            <h4 data-i18n="segments.caseLabel">Use case</h4>
+            <p data-i18n="logistics.case">A site reports missing material: you review the weighing record, the delivery guide and the route to answer with evidence.</p>
+          </div>
+          <div class="seg-actions">
+            <a href="#contacto" class="btn btn-primary" data-segment="LOGISTICS" data-i18n="header.demo">Request demo</a>
+            <a href="#planes" class="btn btn-ghost" data-i18n="hero.seePlans">See plans</a>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -200,22 +254,19 @@
     <span class="deco deco-benefits-1" aria-hidden="true"></span>
     <span class="deco deco-benefits-2" aria-hidden="true"></span>
     <div class="container">
-      <p class="eyebrow" data-i18n="benefits.eyebrow">BENEFICIOS</p>
-      <h2 class="section-title" data-i18n="benefits.title">Beneficios que se ven <span class="accent">en cada entrega</span></h2>
-      <p class="section-desc" data-i18n="benefits.desc">
-        Vigía te da visibilidad y control sobre tus materiales, desde el almacén hasta la obra,
-        para que tus proyectos avancen sin sorpresas.
-      </p>
+      <p class="eyebrow" data-i18n="benefits.eyebrow">BENEFITS</p>
+      <h2 class="section-title" data-i18n="benefits.title">Benefits you can see <span class="accent">in every delivery</span></h2>
+      <p class="section-desc" data-i18n="benefits.desc">Vigía gives you visibility and control over your materials, from the warehouse to the site, so your projects move forward without surprises.</p>
 
       <div class="benefit-grid">
-        <article class="b-card"><div class="b-ico">📍</div><h3 data-i18n="benefits.b1Title">Trazabilidad de materiales</h3><p data-i18n="benefits.b1Desc">Conoce en todo momento dónde están tus materiales, desde el origen hasta la obra.</p></article>
-        <article class="b-card"><div class="b-ico">📦</div><h3 data-i18n="benefits.b2Title">Menor pérdida y faltantes</h3><p data-i18n="benefits.b2Desc">Detecta incidencias y reduce pérdidas con control en cada etapa del proceso.</p></article>
-        <article class="b-card"><div class="b-ico">📑</div><h3 data-i18n="benefits.b3Title">Comparación entre enviado y recibido</h3><p data-i18n="benefits.b3Desc">Valida automáticamente lo enviado contra lo recibido en obra.</p></article>
-        <article class="b-card"><div class="b-ico">⏰</div><h3 data-i18n="benefits.b4Title">Detección temprana de retrasos</h3><p data-i18n="benefits.b4Desc">Identifica desvíos y actúa a tiempo para mantener tu cronograma.</p></article>
-        <article class="b-card"><div class="b-ico">📈</div><h3 data-i18n="benefits.b5Title">Historial y reportes claros</h3><p data-i18n="benefits.b5Desc">Accede a un historial completo y genera reportes para una mejor toma de decisiones.</p></article>
-        <article class="b-card"><div class="b-ico">🏗️</div><h3 data-i18n="benefits.b6Title">Supervisión de varias obras</h3><p data-i18n="benefits.b6Desc">Gestiona todos tus proyectos desde una sola plataforma, con visión global y en tiempo real.</p></article>
+        <article class="b-card"><div class="b-ico" aria-hidden="true">📍</div><h3 data-i18n="benefits.b1Title">Materials traceability</h3><p data-i18n="benefits.b1Desc">Know at all times where your materials are, from the origin to the site.</p></article>
+        <article class="b-card"><div class="b-ico" aria-hidden="true">📦</div><h3 data-i18n="benefits.b2Title">Fewer losses and shortages</h3><p data-i18n="benefits.b2Desc">Detect incidents and reduce losses with control at every stage of the process.</p></article>
+        <article class="b-card"><div class="b-ico" aria-hidden="true">📑</div><h3 data-i18n="benefits.b3Title">Sent vs. received comparison</h3><p data-i18n="benefits.b3Desc">Automatically check what was sent against what the site received.</p></article>
+        <article class="b-card"><div class="b-ico" aria-hidden="true">⏰</div><h3 data-i18n="benefits.b4Title">Early detection of delays</h3><p data-i18n="benefits.b4Desc">Spot deviations and act in time to keep your schedule.</p></article>
+        <article class="b-card"><div class="b-ico" aria-hidden="true">📈</div><h3 data-i18n="benefits.b5Title">Clear history and reports</h3><p data-i18n="benefits.b5Desc">Access a complete history and create reports for better decisions.</p></article>
+        <article class="b-card"><div class="b-ico" aria-hidden="true">🏗️</div><h3 data-i18n="benefits.b6Title">Multi-site supervision</h3><p data-i18n="benefits.b6Desc">Manage all your projects from one platform, with a global real-time view.</p></article>
       </div>
-      <p class="section-strip"><span class="strip-dash"></span> <span data-i18n="benefits.strip">MÁS CONTROL OPERATIVO. MENOS INCERTIDUMBRE EN OBRA.</span> <span class="right">📍 <span data-i18n="strip.allPeru">EN TODO EL PERÚ</span></span></p>
+      <p class="section-strip"><span class="strip-dash"></span> <span data-i18n="benefits.strip">MORE OPERATIONAL CONTROL. LESS UNCERTAINTY ON SITE.</span> <span class="right">📍 <span data-i18n="strip.allPeru">ALL ACROSS PERU</span></span></p>
     </div>
   </section>
 
@@ -223,55 +274,52 @@
   <section class="section plans" id="planes">
     <span class="deco deco-plans" aria-hidden="true"></span>
     <div class="container">
-      <p class="eyebrow" data-i18n="plans.eyebrow">PLANES QUE IMPULSAN TU OPERACIÓN</p>
-      <h2 class="section-title" data-i18n="plans.title">Planes de <span class="accent">suscripción</span></h2>
-      <p class="section-desc" data-i18n="plans.desc">
-        Vigía ofrece planes mensual y anual para constructoras y operaciones logísticas en Perú,
-        con todo lo que necesitas para controlar tus materiales desde el almacén hasta la obra.
-      </p>
+      <p class="eyebrow" data-i18n="plans.eyebrow">PLANS THAT DRIVE YOUR OPERATION</p>
+      <h2 class="section-title" data-i18n="plans.title">Subscription <span class="accent">plans</span></h2>
+      <p class="section-desc" data-i18n="plans.desc">Vigía offers monthly and annual plans for construction companies and logistics operations in Peru, with everything you need to control your materials from the warehouse to the site.</p>
 
       <div class="plan-grid">
         <article class="plan-card">
-          <div class="plan-ico">📊</div>
-          <h3 data-i18n="plans.monthly">Plan Mensual</h3>
-          <p class="plan-desc" data-i18n="plans.monthlyDesc">Ideal para constructoras y operaciones logísticas que necesitan control continuo de materiales.</p>
-          <p class="plan-price"><span class="cur">S/</span> <span class="amt">699</span> <span class="per" data-i18n="plans.perMonth">/ mes</span></p>
+          <div class="plan-ico" aria-hidden="true">📊</div>
+          <h3 data-i18n="plans.monthly">Monthly Plan</h3>
+          <p class="plan-desc" data-i18n="plans.monthlyDesc">Ideal for construction companies and logistics operations that need continuous materials control.</p>
+          <p class="plan-price"><span class="cur">S/</span> <span class="amt">699</span> <span class="per" data-i18n="plans.perMonth">/ month</span></p>
           <ul class="plan-features">
-            <li data-i18n="plans.f1">✓ Hasta 10 obras</li>
-            <li data-i18n="plans.f2">✓ Hasta 20 usuarios</li>
-            <li data-i18n="plans.f3">✓ Gestión completa de materiales</li>
-            <li data-i18n="plans.f4">✓ Despachos, transporte y seguimiento en tiempo real</li>
-            <li data-i18n="plans.f5">✓ Recepciones y control de calidad</li>
-            <li data-i18n="plans.f6">✓ Reportes avanzados y exportación</li>
-            <li data-i18n="plans.f7">✓ Soporte prioritario</li>
+            <li data-i18n="plans.f1">✓ Up to 10 sites</li>
+            <li data-i18n="plans.f2">✓ Up to 20 users</li>
+            <li data-i18n="plans.f3">✓ Complete materials management</li>
+            <li data-i18n="plans.f4">✓ Dispatches, transport and real-time tracking</li>
+            <li data-i18n="plans.f5">✓ Receptions and quality control</li>
+            <li data-i18n="plans.f6">✓ Advanced reports and export</li>
+            <li data-i18n="plans.f7">✓ Priority support</li>
           </ul>
-          <a href="#contacto" class="btn btn-primary btn-block" data-i18n="plans.choose">Elegir plan</a>
+          <a href="#contacto" class="btn btn-primary btn-block" data-plan="MONTHLY" data-i18n="plans.choose">Choose plan</a>
         </article>
 
         <article class="plan-card">
-          <div class="plan-ico">📊</div>
-          <h3 data-i18n="plans.annual">Plan Anual</h3>
-          <p class="plan-desc" data-i18n="plans.annualDesc">La mejor opción para empresas que buscan continuidad y planificación durante todo el año.</p>
-          <p class="plan-price"><span class="cur">S/</span> <span class="amt">6,990</span> <span class="per" data-i18n="plans.perYear">/ año</span></p>
+          <div class="plan-ico" aria-hidden="true">📊</div>
+          <h3 data-i18n="plans.annual">Annual Plan</h3>
+          <p class="plan-desc" data-i18n="plans.annualDesc">The best option for companies looking for continuity and planning throughout the year.</p>
+          <p class="plan-price"><span class="cur">S/</span> <span class="amt">6,990</span> <span class="per" data-i18n="plans.perYear">/ year</span></p>
           <ul class="plan-features">
-            <li data-i18n="plans.f1">✓ Hasta 10 obras</li>
-            <li data-i18n="plans.f2">✓ Hasta 20 usuarios</li>
-            <li data-i18n="plans.f3">✓ Gestión completa de materiales</li>
-            <li data-i18n="plans.f4">✓ Despachos, transporte y seguimiento en tiempo real</li>
-            <li data-i18n="plans.f5">✓ Recepciones y control de calidad</li>
-            <li data-i18n="plans.f6">✓ Reportes avanzados y exportación</li>
-            <li data-i18n="plans.f7">✓ Soporte prioritario</li>
+            <li data-i18n="plans.f1">✓ Up to 10 sites</li>
+            <li data-i18n="plans.f2">✓ Up to 20 users</li>
+            <li data-i18n="plans.f3">✓ Complete materials management</li>
+            <li data-i18n="plans.f4">✓ Dispatches, transport and real-time tracking</li>
+            <li data-i18n="plans.f5">✓ Receptions and quality control</li>
+            <li data-i18n="plans.f6">✓ Advanced reports and export</li>
+            <li data-i18n="plans.f7">✓ Priority support</li>
           </ul>
-          <a href="#contacto" class="btn btn-primary btn-block" data-i18n="plans.choose">Elegir plan</a>
+          <a href="#contacto" class="btn btn-primary btn-block" data-plan="ANNUAL" data-i18n="plans.choose">Choose plan</a>
         </article>
       </div>
 
       <ul class="plans-footer-strip">
-        <li><span class="pf-ico">🛡️</span><div data-i18n="plans.strip1"><b>Implementación rápida</b><small>Empieza a operar en pocos días.</small></div></li>
-        <li><span class="pf-ico">📈</span><div data-i18n="plans.strip2"><b>Escalable</b><small>Crece junto a tus proyectos.</small></div></li>
-        <li><span class="pf-ico">🎧</span><div data-i18n="plans.strip3"><b>Soporte en todo el Perú</b><small>Acompañamos tu operación.</small></div></li>
-        <li><span class="pf-ico">🤝</span><div data-i18n="plans.strip4"><b>Transparencia siempre</b><small>Sin costos ocultos.</small></div></li>
-        <li class="strip-tag" data-i18n="plans.stripTag">CONSTRUIMOS OPERACIONES MÁS EFICIENTES</li>
+        <li><span class="pf-ico" aria-hidden="true">🛡️</span><div data-i18n="plans.strip1"><b>Fast implementation</b><small>Start operating in a few days.</small></div></li>
+        <li><span class="pf-ico" aria-hidden="true">📈</span><div data-i18n="plans.strip2"><b>Scalable</b><small>Grows with your projects.</small></div></li>
+        <li><span class="pf-ico" aria-hidden="true">🎧</span><div data-i18n="plans.strip3"><b>Support across Peru</b><small>We support your operation.</small></div></li>
+        <li><span class="pf-ico" aria-hidden="true">🤝</span><div data-i18n="plans.strip4"><b>Always transparent</b><small>No hidden costs.</small></div></li>
+        <li class="strip-tag" data-i18n="plans.stripTag">WE BUILD MORE EFFICIENT OPERATIONS</li>
       </ul>
     </div>
   </section>
@@ -279,75 +327,72 @@
   <!-- ================= EQUIPO ================= -->
   <section class="section team" id="equipo">
     <div class="container">
-      <p class="eyebrow" data-i18n="team.eyebrow">EL TALENTO QUE CONSTRUYE SOLUCIONES</p>
+      <p class="eyebrow" data-i18n="team.eyebrow">THE TALENT THAT BUILDS SOLUTIONS</p>
       <div class="team-head">
         <div>
-          <h2 class="section-title" data-i18n="team.title">Nuestro equipo <span class="accent">de desarrollo</span></h2>
-          <p class="section-desc" data-i18n="team.desc">
-            Somos un equipo multidisciplinario comprometido con aplicar tecnología
-            para resolver retos reales en la construcción y la logística en el Perú.
-          </p>
+          <h2 class="section-title" data-i18n="team.title">Our development <span class="accent">team</span></h2>
+          <p class="section-desc" data-i18n="team.desc">We are a multidisciplinary team committed to using technology to solve real challenges in construction and logistics in Peru.</p>
         </div>
         <div class="team-tag">
-          <span class="team-tag-ico">👥</span>
-          <span data-i18n="team.tag">DIFERENTES DISCIPLINAS,<br />UN MISMO PROPÓSITO</span>
+          <span class="team-tag-ico" aria-hidden="true">👥</span>
+          <span data-i18n="team.tag">DIFFERENT DISCIPLINES,<br />ONE PURPOSE</span>
         </div>
       </div>
 
       <div class="team-grid">
         <article class="t-card">
           <div class="t-photo">
-            <img src="assets/Ramos-Elias.jpg" alt="Foto de Elías" data-i18n-alt="team.eliasPhoto" />
+            <img src="assets/Ramos-Elias.jpg" width="600" height="600" loading="lazy" alt="Photo of Elías" data-i18n-alt="team.eliasPhoto" />
           </div>
           <h3>Elías</h3>
-          <p class="t-role" data-i18n="team.eliasRole">UX/UI y Frontend</p>
-          <p class="t-desc" data-i18n="team.eliasDesc">Diseña experiencias simples e intuitivas que impulsan la adopción.</p>
+          <p class="t-role" data-i18n="team.eliasRole">UX/UI and Frontend</p>
+          <p class="t-desc" data-i18n="team.eliasDesc">Designs simple, intuitive experiences that drive adoption.</p>
         </article>
         <article class="t-card">
           <div class="t-photo">
-            <img src="assets/Elizabeth.jpg" alt="Foto de Elizabeth" data-i18n-alt="team.elizabethPhoto" />
+            <img src="assets/Elizabeth.jpg" width="600" height="600" loading="lazy" alt="Photo of Elizabeth" data-i18n-alt="team.elizabethPhoto" />
           </div>
           <h3>Elizabeth</h3>
-          <p class="t-role" data-i18n="team.elizabethRole">Investigación y negocio</p>
-          <p class="t-desc" data-i18n="team.elizabethDesc">Analiza el mercado y las necesidades del sector para guiar el crecimiento del proyecto.</p>
+          <p class="t-role" data-i18n="team.elizabethRole">Research and business</p>
+          <p class="t-desc" data-i18n="team.elizabethDesc">Analyzes the market and the needs of the sector to guide the growth of the project.</p>
         </article>
         <article class="t-card">
           <div class="t-photo">
-            <img src="assets/Andree.jpg" alt="Foto de Mathias" data-i18n-alt="team.mathiasPhoto" />
+            <img src="assets/Andree.jpg" width="600" height="600" loading="lazy" alt="Photo of Mathias" data-i18n-alt="team.mathiasPhoto" />
           </div>
           <h3>Mathias</h3>
-          <p class="t-role" data-i18n="team.mathiasRole">Análisis funcional</p>
-          <p class="t-desc" data-i18n="team.mathiasDesc">Traduce las necesidades del usuario en soluciones claras y viables.</p>
+          <p class="t-role" data-i18n="team.mathiasRole">Functional analysis</p>
+          <p class="t-desc" data-i18n="team.mathiasDesc">Turns user needs into clear, feasible solutions.</p>
         </article>
         <article class="t-card">
           <div class="t-photo">
-            <img src="assets/Fabian.jpg" alt="Foto de Fabián" data-i18n-alt="team.fabianPhoto" />
+            <img src="assets/Fabian.jpg" width="600" height="600" loading="lazy" alt="Photo of Fabián" data-i18n-alt="team.fabianPhoto" />
           </div>
           <h3>Fabián</h3>
-          <p class="t-role" data-i18n="team.fabianRole">Desarrollo</p>
-          <p class="t-desc" data-i18n="team.fabianDesc">Convierte ideas en funcionalidades robustas y escalables.</p>
+          <p class="t-role" data-i18n="team.fabianRole">Development</p>
+          <p class="t-desc" data-i18n="team.fabianDesc">Turns ideas into robust, scalable features.</p>
         </article>
         <article class="t-card">
           <div class="t-photo">
-            <img src="assets/leo.jpeg" alt="Foto de Leonardo" data-i18n-alt="team.leonardoPhoto" />
+            <img src="assets/leo.jpeg" width="600" height="600" loading="lazy" alt="Photo of Leonardo" data-i18n-alt="team.leonardoPhoto" />
           </div>
           <h3>Leonardo</h3>
-          <p class="t-role" data-i18n="team.leonardoRole">Documentación y soporte</p>
-          <p class="t-desc" data-i18n="team.leonardoDesc">Genera documentación clara y brinda soporte para una implementación exitosa.</p>
+          <p class="t-role" data-i18n="team.leonardoRole">Documentation and support</p>
+          <p class="t-desc" data-i18n="team.leonardoDesc">Writes clear documentation and provides support for a successful implementation.</p>
         </article>
       </div>
 
       <div class="video-block">
-        <h3 class="video-title" data-i18n="team.videoTitle">Sobre el equipo</h3>
+        <h3 class="video-title" data-i18n="team.videoTitle">About the team</h3>
         <div class="video-frame">
-          <iframe src="https://www.youtube.com/embed/8jhRrFqgy-8" data-i18n-title="team.videoFrameTitle" title="Sobre el equipo" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <iframe src="https://www.youtube.com/embed/8jhRrFqgy-8" data-i18n-title="team.videoFrameTitle" title="About the team" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
       </div>
 
       <ul class="team-footer-strip">
-        <li data-i18n="team.strip1">💡 <b>Ideas que construyen</b></li>
-        <li data-i18n="team.strip2">⚙️ <b>Tecnología con propósito</b></li>
-        <li data-i18n="team.strip3">📊 <b>Un Perú más eficiente</b></li>
+        <li data-i18n="team.strip1">💡 <b>Ideas that build</b></li>
+        <li data-i18n="team.strip2">⚙️ <b>Technology with purpose</b></li>
+        <li data-i18n="team.strip3">📊 <b>A more efficient Peru</b></li>
       </ul>
     </div>
   </section>
@@ -358,16 +403,13 @@
       <div class="cta-card">
         <span class="deco deco-cta" aria-hidden="true"></span>
         <div class="cta-copy">
-          <p class="eyebrow eyebrow-light" data-i18n="cta.eyebrow">EMPIEZA HOY</p>
-          <h2 class="cta-title" data-i18n="cta.title">Lleva el control de tus materiales <span class="accent">al siguiente nivel</span></h2>
-          <p class="cta-desc" data-i18n="cta.desc">
-            Centraliza despachos, transporte y recepciones en una sola plataforma y detecta
-            faltantes y retrasos a tiempo.
-          </p>
+          <p class="eyebrow eyebrow-light" data-i18n="cta.eyebrow">START TODAY</p>
+          <h2 class="cta-title" data-i18n="cta.title">Take control of your materials <span class="accent">to the next level</span></h2>
+          <p class="cta-desc" data-i18n="cta.desc">Bring dispatches, transport and receptions together on a single platform and detect shortages and delays in time.</p>
         </div>
         <div class="cta-actions">
-          <a href="https://vigia-frontend-8084.web.app" class="btn btn-primary" data-i18n="cta.primary">Ir a la plataforma <span class="arrow">→</span></a>
-          <a href="#planes" class="btn btn-ghost-light" data-i18n="cta.secondary">Ver planes</a>
+          <a href="https://vigia-frontend-8084.web.app/?v=2.1.0" class="btn btn-primary" data-i18n="cta.primary">Go to the platform <span class="arrow">→</span></a>
+          <a href="#planes" class="btn btn-ghost-light" data-i18n="cta.secondary">See plans</a>
         </div>
       </div>
     </div>
@@ -378,18 +420,13 @@
     <div class="container">
       <div class="contact-grid">
         <div class="contact-copy">
-          <p class="eyebrow" data-i18n="contact.eyebrow">SOLICITAR SUSCRIPCIÓN</p>
-          <h2 class="section-title" id="contactTitle" data-i18n="contact.title">
-            Conversemos sobre <span class="accent">tu operación</span>
-          </h2>
-          <p class="section-subtitle" data-i18n="contact.subtitle">
-            Déjanos los datos de tu empresa y el equipo comercial de Trazza Labs se comunicará
-            contigo para activar tu plan de Vigía y configurar tus primeros frentes de obra.
-          </p>
+          <p class="eyebrow" data-i18n="contact.eyebrow">REQUEST SUBSCRIPTION</p>
+          <h2 class="section-title" id="contactTitle" data-i18n="contact.title">Let us talk about <span class="accent">your operation</span></h2>
+          <p class="section-subtitle" data-i18n="contact.subtitle">Leave your company details and the Trazza Labs commercial team will contact you to activate your Vigía plan and configure your first construction sites.</p>
           <ul class="contact-highlights">
-            <li data-i18n="contact.point1">✓ Activación guiada para empresas constructoras y logísticas</li>
-            <li data-i18n="contact.point2">✓ Validación directa con el canal oficial de Trazza Labs</li>
-            <li data-i18n="contact.point3">✓ Respuesta comercial en menos de 24 horas hábiles</li>
+            <li data-i18n="contact.point1">✓ Guided onboarding for construction and logistics companies</li>
+            <li data-i18n="contact.point2">✓ Direct validation through Trazza Labs official channel</li>
+            <li data-i18n="contact.point3">✓ Commercial response in under 24 business hours</li>
           </ul>
         </div>
 
@@ -400,13 +437,11 @@
           novalidate
           aria-describedby="contactFormHint"
         >
-          <p id="contactFormHint" class="contact-form-hint" data-i18n="contact.requiredHint">
-            Los campos marcados con * son obligatorios.
-          </p>
+          <p id="contactFormHint" class="contact-form-hint" data-i18n="contact.requiredHint">Fields marked with * are required.</p>
 
           <div class="form-row">
             <div class="form-field">
-              <label for="contactFullName" data-i18n="contact.fullNameLabel">Nombre completo *</label>
+              <label for="contactFullName" data-i18n="contact.fullNameLabel">Full name *</label>
               <input
                 id="contactFullName"
                 name="fullName"
@@ -415,7 +450,7 @@
                 required
                 minlength="2"
                 maxlength="120"
-                placeholder="Ej. Carlos Mendoza"
+                placeholder="e.g. Carlos Mendoza"
                 data-i18n-placeholder="contact.fullNamePlaceholder"
                 aria-required="true"
                 aria-describedby="contactFullNameError"
@@ -424,7 +459,7 @@
             </div>
 
             <div class="form-field">
-              <label for="contactCompanyName" data-i18n="contact.companyLabel">Empresa *</label>
+              <label for="contactCompanyName" data-i18n="contact.companyLabel">Company *</label>
               <input
                 id="contactCompanyName"
                 name="companyName"
@@ -433,7 +468,7 @@
                 required
                 minlength="2"
                 maxlength="160"
-                placeholder="Ej. Constructora Andina SAC"
+                placeholder="e.g. Constructora Andina SAC"
                 data-i18n-placeholder="contact.companyPlaceholder"
                 aria-required="true"
                 aria-describedby="contactCompanyNameError"
@@ -444,7 +479,7 @@
 
           <div class="form-row">
             <div class="form-field">
-              <label for="contactEmail" data-i18n="contact.emailLabel">Correo corporativo *</label>
+              <label for="contactEmail" data-i18n="contact.emailLabel">Work email *</label>
               <input
                 id="contactEmail"
                 name="email"
@@ -452,7 +487,7 @@
                 autocomplete="email"
                 required
                 maxlength="180"
-                placeholder="nombre@empresa.pe"
+                placeholder="name@company.pe"
                 data-i18n-placeholder="contact.emailPlaceholder"
                 aria-required="true"
                 aria-describedby="contactEmailError"
@@ -461,7 +496,7 @@
             </div>
 
             <div class="form-field">
-              <label for="contactPhone" data-i18n="contact.phoneLabel">Teléfono (opcional)</label>
+              <label for="contactPhone" data-i18n="contact.phoneLabel">Phone (optional)</label>
               <input
                 id="contactPhone"
                 name="phone"
@@ -478,7 +513,7 @@
 
           <div class="form-row">
             <div class="form-field">
-              <label for="contactSegment" data-i18n="contact.segmentLabel">Segmento de empresa *</label>
+              <label for="contactSegment" data-i18n="contact.segmentLabel">Business segment *</label>
               <select
                 id="contactSegment"
                 name="segment"
@@ -486,37 +521,36 @@
                 aria-required="true"
                 aria-describedby="contactSegmentError"
               >
-                <option value="" data-i18n="contact.segmentPlaceholder">Selecciona un segmento</option>
-                <option value="CONSTRUCTION" data-i18n="contact.segmentConstruction">Empresa constructora o inmobiliaria</option>
-                <option value="LOGISTICS" data-i18n="contact.segmentLogistics">Logística, transporte o almacén satélite</option>
-                <option value="OTHER" data-i18n="contact.segmentOther">Otro sector</option>
+                <option value="" data-i18n="contact.segmentPlaceholder">Select a segment</option>
+                <option value="CONSTRUCTION" data-i18n="contact.segmentConstruction">Construction or real-estate company</option>
+                <option value="LOGISTICS" data-i18n="contact.segmentLogistics">Logistics, transport or satellite warehouse</option>
+                <option value="OTHER" data-i18n="contact.segmentOther">Other industry</option>
               </select>
               <span id="contactSegmentError" class="field-error" role="alert"></span>
             </div>
 
             <div class="form-field">
-              <label for="contactPlan" data-i18n="contact.planLabel">Plan de interés (opcional)</label>
+              <label for="contactPlan" data-i18n="contact.planLabel">Plan of interest (optional)</label>
               <select id="contactPlan" name="plan" aria-describedby="contactPlanError">
-                <option value="" data-i18n="contact.planPlaceholder">Sin preferencia aún</option>
-                <option value="STARTER" data-i18n="contact.planStarter">Starter</option>
-                <option value="PRO" data-i18n="contact.planPro">Pro</option>
-                <option value="ENTERPRISE" data-i18n="contact.planEnterprise">Enterprise</option>
-                <option value="CUSTOM" data-i18n="contact.planCustom">A medida</option>
+                <option value="" data-i18n="contact.planPlaceholder">No preference yet</option>
+                <option value="MONTHLY" data-i18n="plans.monthly">Monthly Plan</option>
+                <option value="ANNUAL" data-i18n="plans.annual">Annual Plan</option>
+                <option value="CUSTOM" data-i18n="contact.planCustom">Custom</option>
               </select>
               <span id="contactPlanError" class="field-error" role="alert"></span>
             </div>
           </div>
 
           <div class="form-field">
-            <label for="contactMessage" data-i18n="contact.messageLabel">Cuéntanos tu necesidad *</label>
+            <label for="contactMessage" data-i18n="contact.messageLabel">Tell us about your needs *</label>
             <textarea
               id="contactMessage"
               name="message"
               rows="4"
               required
               minlength="10"
-              maxlength="1500"
-              placeholder="Indica número de obras, almacenes o flujo que deseas controlar con Vigía."
+              maxlength="1400"
+              placeholder="Share the number of sites, warehouses or flow you want to control with Vigía."
               data-i18n-placeholder="contact.messagePlaceholder"
               aria-required="true"
               aria-describedby="contactMessageError"
@@ -527,14 +561,14 @@
           <div id="contactFormStatus" class="contact-status" role="status" aria-live="polite" hidden></div>
 
           <div class="contact-actions">
-            <button type="submit" id="contactSubmitBtn" class="btn btn-primary" data-i18n="contact.submit">
-              Enviar solicitud <span class="arrow">→</span>
-            </button>
+            <button type="submit" id="contactSubmitBtn" class="btn btn-primary" data-i18n="contact.submit">Send request <span class="arrow">→</span></button>
           </div>
         </form>
       </div>
     </div>
   </section>
+
+  </main>
 
   <!-- ================= FOOTER ================= -->
   <footer class="site-footer" id="footer-contacto">
@@ -543,43 +577,42 @@
       <div class="footer-brand">
         <div class="brand brand-light">
           <span class="brand-name">Vigia</span>
-          <span class="brand-tag" data-i18n="brand.tag">CONSTRUYE<br />CON VISIÓN</span>
+          <span class="brand-tag" data-i18n="brand.tag">BUILD<br />WITH VISION</span>
         </div>
-        <p data-i18n="footer.desc">Tecnología para una construcción más eficiente, transparente y segura en todo el Perú.</p>
-        <ul class="socials" data-i18n-aria-label="footer.socialLabel" aria-label="Redes sociales">
-          <li><a href="#" aria-label="LinkedIn">in</a></li>
-          <li><a href="#" aria-label="YouTube">▶</a></li>
-          <li><a href="#" aria-label="Email">✉</a></li>
+        <p data-i18n="footer.desc">Technology for more efficient, transparent and safe construction all across Peru.</p>
+        <ul class="socials" data-i18n-aria-label="footer.socialLabel" aria-label="Social networks">
+          <li><a href="https://youtu.be/RjaLFXTpLvg" target="_blank" rel="noopener" data-i18n-aria-label="footer.youtube" aria-label="Watch the product video on YouTube"><span aria-hidden="true">▶</span></a></li>
+          <li><a href="mailto:contacto@vigia.pe" data-i18n-aria-label="footer.email" aria-label="Send an email to Vigía"><span aria-hidden="true">✉</span></a></li>
         </ul>
-        <p class="strip-line"><span class="strip-dash"></span> <span data-i18n="strip.allPeru">EN TODO EL PERÚ</span></p>
+        <p class="strip-line"><span class="strip-dash"></span> <span data-i18n="strip.allPeru">ALL ACROSS PERU</span></p>
       </div>
 
       <div class="footer-col">
-        <h4 data-i18n="footer.product">Producto</h4>
-        <ul><li><a href="#como-funciona" data-i18n="nav.how">Cómo funciona</a></li><li><a href="#beneficios" data-i18n="nav.benefits">Beneficios</a></li><li><a href="#planes" data-i18n="nav.plans">Planes</a></li></ul>
+        <h4 data-i18n="footer.product">Product</h4>
+        <ul><li><a href="#como-funciona" data-i18n="nav.how">How it works</a></li><li><a href="#soluciones" data-i18n="nav.solutions">Solutions</a></li><li><a href="#beneficios" data-i18n="nav.benefits">Benefits</a></li><li><a href="#planes" data-i18n="nav.plans">Plans</a></li></ul>
       </div>
       <div class="footer-col">
-        <h4 data-i18n="footer.company">Empresa</h4>
-        <ul><li><a href="#equipo" data-i18n="nav.team">Equipo</a></li><li><a href="#contacto" data-i18n="nav.contact">Contacto</a></li></ul>
+        <h4 data-i18n="footer.company">Company</h4>
+        <ul><li><a href="#equipo" data-i18n="nav.team">Team</a></li><li><a href="#contacto" data-i18n="nav.contact">Contact</a></li></ul>
       </div>
       <div class="footer-col">
         <h4 data-i18n="footer.legal">Legal</h4>
-        <ul><li><a href="terminos-y-condiciones.html" data-i18n="footer.terms">Términos y condiciones</a></li><li><a href="politica-de-privacidad.html" data-i18n="footer.privacy">Política de privacidad y seguridad</a></li></ul>
+        <ul><li><a href="terminos-y-condiciones.html" data-i18n="footer.terms">Terms and conditions</a></li><li><a href="politica-de-privacidad.html" data-i18n="footer.privacy">Privacy and security policy</a></li></ul>
       </div>
       <div class="footer-col">
-        <h4 data-i18n="footer.contactUs">Contáctanos</h4>
+        <h4 data-i18n="footer.contactUs">Contact us</h4>
         <ul class="contact-list">
-          <li data-i18n="footer.location">📍 Lima, Perú</li>
-          <li>✉ contacto@vigia.pe</li>
-          <li>📞 +51 999 123 456</li>
+          <li data-i18n="footer.location">📍 Lima, Peru</li>
+          <li><span aria-hidden="true">✉</span> <a href="mailto:contacto@vigia.pe">contacto@vigia.pe</a></li>
+          <li><span aria-hidden="true">📞</span> +51 999 123 456</li>
         </ul>
       </div>
     </div>
 
     <div class="footer-bottom">
       <div class="container footer-bottom-inner">
-        <span data-i18n="footer.rights">© 2026 Vigía. Todos los derechos reservados.</span>
-        <span class="right"><span class="strip-dash"></span> <span data-i18n="strip.trust">TRANSPARENCIA QUE CONSTRUYE CONFIANZA</span></span>
+        <span data-i18n="footer.rights">© 2026 Vigía. All rights reserved.</span>
+        <span class="right"><span class="strip-dash"></span> <span data-i18n="strip.trust">TRANSPARENCY THAT BUILDS TRUST</span></span>
       </div>
     </div>
   </footer>

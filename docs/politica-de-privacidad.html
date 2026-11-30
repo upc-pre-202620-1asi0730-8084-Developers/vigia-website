@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title data-i18n="privacy.metaTitle">Políticas de Privacidad y Seguridad | Vigía</title>
+  <title data-i18n="privacy.metaTitle">Privacy and Security Policies | Vigía</title>
   <meta name="description" data-i18n-content="privacy.metaDesc"
-    content="Políticas de Privacidad y Seguridad de la Información de Vigía bajo la Ley Nº 29733 de Protección de Datos Personales de la República del Perú." />
+    content="Information Privacy and Security Policies of Vigía under Peruvian Law No. 29733 on Personal Data Protection." />
   <meta name="keywords"
     content="política de privacidad, ley 29733, protección de datos Perú, derechos ARCO, ciberseguridad, Vigía, Trazza Labs" />
   <meta name="author" content="Trazza Labs" />
@@ -14,38 +14,43 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
     rel="stylesheet" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 
 <body>
 
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
+
   <!-- ================= HEADER ================= -->
   <header class="site-header" id="top">
     <div class="container header-inner">
-      <a href="index.html#top" class="brand" data-i18n-aria-label="header.brandLabel" aria-label="Vigía — Inicio">
+      <a href="index.html#top" class="brand" data-i18n-aria-label="header.brandLabel" aria-label="Vigía — Home">
         <span class="brand-name">Vigia</span>
-        <span class="brand-tag" data-i18n="brand.tag">CONSTRUYE<br />CON VISIÓN</span>
+        <span class="brand-tag" data-i18n="brand.tag">BUILD<br />WITH VISION</span>
       </a>
 
-      <nav class="main-nav" id="mainNav" data-i18n-aria-label="header.navLabel" aria-label="Navegación principal">
-        <a href="index.html#top" class="nav-link" data-i18n="nav.home">Inicio</a>
-        <a href="index.html#como-funciona" class="nav-link" data-i18n="nav.how">Cómo funciona</a>
-        <a href="index.html#beneficios" class="nav-link" data-i18n="nav.benefits">Beneficios</a>
-        <a href="index.html#planes" class="nav-link" data-i18n="nav.plans">Planes</a>
-        <a href="index.html#equipo" class="nav-link" data-i18n="nav.team">Equipo</a>
-        <a href="index.html#contacto" class="nav-link" data-i18n="nav.contact">Contacto</a>
+      <nav class="main-nav" id="mainNav" data-i18n-aria-label="header.navLabel" aria-label="Main navigation">
+        <a href="index.html#top" class="nav-link" data-i18n="nav.home">Home</a>
+        <a href="index.html#como-funciona" class="nav-link" data-i18n="nav.how">How it works</a>
+        <a href="index.html#soluciones" class="nav-link" data-i18n="nav.solutions">Solutions</a>
+        <a href="index.html#beneficios" class="nav-link" data-i18n="nav.benefits">Benefits</a>
+        <a href="index.html#planes" class="nav-link" data-i18n="nav.plans">Plans</a>
+        <a href="index.html#equipo" class="nav-link" data-i18n="nav.team">Team</a>
+        <a href="index.html#contacto" class="nav-link" data-i18n="nav.contact">Contact</a>
+        <a href="https://vigia-frontend-8084.web.app/?v=2.1.0#/iam/sign-in" class="nav-link nav-signin" data-i18n="header.signIn">Sign in</a>
       </nav>
 
       <div class="header-actions">
-        <div class="lang-switch" role="group" data-i18n-aria-label="header.languageLabel" aria-label="Idioma">
-          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
-          <span class="lang-sep">|</span>
-          <button type="button" class="lang-btn active" data-lang="es" aria-pressed="true">ES</button>
+        <div class="lang-switch" role="group" data-i18n-aria-label="header.languageLabel" aria-label="Language">
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+          <span class="lang-sep" aria-hidden="true">|</span>
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
         </div>
-        <a href="https://vigia-frontend-8084.web.app" class="btn btn-outline" data-i18n="header.signIn">Iniciar
-          sesión</a>
+        <a href="index.html#contacto" class="btn btn-primary btn-demo" data-i18n="header.demo">Request demo</a>
+        <a href="https://vigia-frontend-8084.web.app/?v=2.1.0#/iam/sign-in" class="btn btn-outline btn-signin" data-i18n="header.signIn">Sign in</a>
         <button type="button" class="menu-toggle" id="menuToggle" data-i18n-aria-label="header.openMenu"
-          aria-label="Abrir menú" aria-expanded="false">
+          aria-label="Open menu" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
       </div>
@@ -53,65 +58,54 @@
   </header>
 
   <!-- ================= MAIN LEGAL CONTENT ================= -->
-  <main class="legal-main">
+  <main class="legal-main" id="main">
     <div class="container">
 
       <!-- Breadcrumbs & Print Action -->
       <div class="legal-breadcrumb-bar">
-        <nav class="legal-breadcrumb" data-i18n-aria-label="legal.breadcrumbLabel" aria-label="Migas de pan">
-          <a href="index.html" data-i18n="nav.home">Inicio</a>
+        <nav class="legal-breadcrumb" data-i18n-aria-label="legal.breadcrumbLabel" aria-label="Breadcrumb">
+          <a href="index.html" data-i18n="nav.home">Home</a>
           <span>/</span>
           <span data-i18n="footer.legal">Legal</span>
           <span>/</span>
-          <strong data-i18n="privacy.title">Política de privacidad</strong>
+          <strong data-i18n="privacy.title">Privacy policy</strong>
         </nav>
         <button type="button" class="btn-print" onclick="window.print()">
-          <span data-i18n="privacy.print">Imprimir / Guardar PDF</span>
+          <span data-i18n="privacy.print">Print / Save PDF</span>
         </button>
       </div>
 
       <!-- Header Card -->
       <div class="legal-header-card privacy-border">
         <div class="legal-badges">
-          <span class="legal-badge badge-green" data-i18n="privacy.badgeLaw">Ley Nº 29733 (Perú)</span>
-          <span class="legal-badge badge-gray" data-i18n="privacy.badgeDs">D.S. 003-2013-JUS</span>
-          <span class="legal-badge badge-blue" data-i18n="privacy.badgeSecurity">Cifrado TLS 1.3 & AES-256</span>
+          <span class="legal-badge badge-green" data-i18n="privacy.badgeLaw">Law No. 29733 (Peru)</span>
+          <span class="legal-badge badge-gray" data-i18n="privacy.badgeDs">Supreme Decree 003-2013-JUS</span>
+          <span class="legal-badge badge-blue" data-i18n="privacy.badgeSecurity">TLS 1.3 & AES-256 Encryption</span>
           <span class="legal-badge badge-amber" data-i18n="privacy.badgeAuthority">MINJUS - ANPDP</span>
         </div>
-        <p class="eyebrow" data-i18n="privacy.eyebrow">PROTECCIÓN DE DATOS PERSONALES Y CIBERSEGURIDAD</p>
-        <h1 class="legal-title" data-i18n="privacy.headerTitle">Políticas de Privacidad y Seguridad de la Información
-        </h1>
-        <p class="legal-subtitle" data-i18n="privacy.headerSubtitle">
-          Cumplimiento estricto de la Ley Nº 29733 de Protección de Datos Personales del Perú y directivas de
-          ciberseguridad industrial.
-        </p>
+        <p class="eyebrow" data-i18n="privacy.eyebrow">PERSONAL DATA PROTECTION & CYBERSECURITY</p>
+        <h1 class="legal-title" data-i18n="privacy.headerTitle">Privacy and Information Security Policies</h1>
+        <p class="legal-subtitle" data-i18n="privacy.headerSubtitle">Strict compliance with Peruvian Law No. 29733 on Personal Data Protection and industrial cybersecurity directives.</p>
         <div class="legal-meta">
-          <span data-i18n="privacy.updated">Última actualización: 27 de Octubre de 2026</span>
+          <span data-i18n="privacy.updated">📅 Last updated: October 27, 2026</span>
           <span>&bull;</span>
-          <span data-i18n="privacy.jurisdiction">Lima, República del Perú</span>
+          <span data-i18n="privacy.jurisdiction">📍 Lima, Republic of Peru</span>
         </div>
       </div>
 
       <!-- Tabla de Contenido Rápido (TOC) -->
-      <nav class="legal-toc" data-i18n-aria-label="privacy.tocLabel" aria-label="Índice de secciones de privacidad">
+      <nav class="legal-toc" data-i18n-aria-label="privacy.tocLabel" aria-label="Privacy section index">
         <div class="legal-toc-title">
-          <span data-i18n="terms.tocTitle">Índice del documento</span>
+          <span data-i18n="terms.tocTitle">Document Index</span>
         </div>
         <div class="legal-toc-grid">
-          <a href="#psec-1" class="toc-link"><span class="toc-num">01</span> <span data-i18n="privacy.nav1">Marco
-              Normativo</span></a>
-          <a href="#psec-2" class="toc-link"><span class="toc-num">02</span> <span data-i18n="privacy.nav2">Datos
-              Recopilados</span></a>
-          <a href="#psec-3" class="toc-link"><span class="toc-num">03</span> <span data-i18n="privacy.nav3">Finalidad
-              del Tratamiento</span></a>
-          <a href="#psec-4" class="toc-link"><span class="toc-num">04</span> <span data-i18n="privacy.nav4">Medidas de
-              Seguridad</span></a>
-          <a href="#psec-5" class="toc-link"><span class="toc-num">05</span> <span data-i18n="privacy.nav5">Derechos
-              ARCO</span></a>
-          <a href="#psec-6" class="toc-link"><span class="toc-num">06</span> <span data-i18n="privacy.nav6">Conservación
-              de Datos</span></a>
-          <a href="#psec-7" class="toc-link"><span class="toc-num">07</span> <span data-i18n="privacy.nav7">Contacto y
-              Autoridad</span></a>
+          <a href="#psec-1" class="toc-link"><span class="toc-num">01</span> <span data-i18n="privacy.nav1">Regulatory Framework</span></a>
+          <a href="#psec-2" class="toc-link"><span class="toc-num">02</span> <span data-i18n="privacy.nav2">Collected Data</span></a>
+          <a href="#psec-3" class="toc-link"><span class="toc-num">03</span> <span data-i18n="privacy.nav3">Processing Purpose</span></a>
+          <a href="#psec-4" class="toc-link"><span class="toc-num">04</span> <span data-i18n="privacy.nav4">Security Measures</span></a>
+          <a href="#psec-5" class="toc-link"><span class="toc-num">05</span> <span data-i18n="privacy.nav5">ARCO Rights</span></a>
+          <a href="#psec-6" class="toc-link"><span class="toc-num">06</span> <span data-i18n="privacy.nav6">Data Retention</span></a>
+          <a href="#psec-7" class="toc-link"><span class="toc-num">07</span> <span data-i18n="privacy.nav7">Contact & Authority</span></a>
         </div>
       </nav>
 
@@ -120,201 +114,131 @@
 
         <!-- Sección 1 -->
         <section id="psec-1" class="legal-section-card">
-          <h2><span class="sec-badge green">01</span> <span data-i18n="privacy.s1Title">Marco Normativo y Registro del
-              Banco de Datos</span></h2>
-          <p data-i18n="privacy.s1p1">
-            Trazza Labs S.A.C., titular de la plataforma web Vigía, reconoce y garantiza el derecho fundamental a la
-            protección de datos personales consagrado en el artículo 2, numeral 6 de la Constitución Política del Perú,
-            en estricta conformidad con la Ley Nº 29733 (Ley de Protección de Datos Personales) y su Reglamento aprobado
-            por Decreto Supremo Nº 003-2013-JUS.
-          </p>
-          <p data-i18n="privacy.s1p2">
-            Los datos recopilados a través de la plataforma son incorporados al banco de datos personales de titularidad
-            de Trazza Labs, el cual se encuentra registrado ante el Registro Nacional de Protección de Datos Personales
-            administrado por el Ministerio de Justicia y Derechos Humanos (MINJUS).
-          </p>
+          <h2><span class="sec-badge green">01</span> <span data-i18n="privacy.s1Title">Regulatory Framework and Data Bank Registration</span></h2>
+          <p data-i18n="privacy.s1p1">Trazza Labs S.A.C., owner of the Vigía web platform, recognizes and guarantees the fundamental right to personal data protection enshrined in Article 2, Item 6 of the Political Constitution of Peru, in strict compliance with Law No. 29733 (Personal Data Protection Law) and its Regulations approved by Supreme Decree No. 003-2013-JUS.</p>
+          <p data-i18n="privacy.s1p2">Data collected through the platform is stored in personal data banks owned by Trazza Labs, which are registered with the National Registry for Personal Data Protection administered by the Ministry of Justice and Human Rights (MINJUS).</p>
           <div class="callout callout-success">
             <div>
-              <strong data-i18n="privacy.s1CalloutTitle">Principio de Legalidad y Consentimiento:</strong>
-              <span data-i18n="privacy.s1CalloutText"> El tratamiento de los datos personales de los colaboradores de
-                obra se realiza con arreglo a la ley, mediando consentimiento previo, expreso e informado o en el marco
-                de la relación laboral y contractual suscrita con sus empleadores.</span>
+              <strong data-i18n="privacy.s1CalloutTitle">Legality and Consent Principle:</strong>
+              <span data-i18n="privacy.s1CalloutText"> The processing of on-site staff data is conducted in accordance with the law, with prior, express and informed consent or within the scope of the employment/contractual relationship signed with employers.</span>
             </div>
           </div>
         </section>
 
         <!-- Sección 2 -->
         <section id="psec-2" class="legal-section-card">
-          <h2><span class="sec-badge green">02</span> <span data-i18n="privacy.s2Title">Categorías de Datos
-              Recopilados</span></h2>
-          <p data-i18n="privacy.s2Intro">
-            Para la operatividad del sistema de trazabilidad de insumos y control de obra, Vigía recolecta
-            exclusivamente los datos necesarios y pertinentes clasificados en tres categorías principales:
-          </p>
+          <h2><span class="sec-badge green">02</span> <span data-i18n="privacy.s2Title">Categories of Processed Data</span></h2>
+          <p data-i18n="privacy.s2Intro">For the operation of the material traceability and site verification system, Vigía collects only necessary and relevant data grouped into three main categories:</p>
           <div class="roles-cards-grid">
             <div class="role-box">
-              <div class="role-box-title" data-i18n="privacy.s2Cat1Title">Datos de Identificación del Personal</div>
-              <p data-i18n="privacy.s2Cat1Text">Nombres completos, Documento Nacional de Identidad (DNI) o Carné de
-                Extranjería, correo corporativo y rol institucional asignado para control de accesos.</p>
+              <div class="role-box-title" data-i18n="privacy.s2Cat1Title">Personnel Identification Data</div>
+              <p data-i18n="privacy.s2Cat1Text">Full names, National Identity Document (DNI) or Foreigner ID, corporate email and assigned institutional role for access control.</p>
             </div>
             <div class="role-box">
-              <div class="role-box-title" data-i18n="privacy.s2Cat2Title">Telemetría y Geolocalización</div>
-              <p data-i18n="privacy.s2Cat2Text">Coordenadas satelitales GPS del vehículo de carga en tránsito, marcas
-                temporales de ingreso/salida a geocercas autorizadas e identificador del dispositivo telemático.</p>
+              <div class="role-box-title" data-i18n="privacy.s2Cat2Title">Telemetry and Geolocation</div>
+              <p data-i18n="privacy.s2Cat2Text">Cargo vehicle satellite GPS coordinates in transit, timestamps for entry/departure across authorized geofences and unique telematics device ID.</p>
             </div>
             <div class="role-box">
-              <div class="role-box-title" data-i18n="privacy.s2Cat3Title">Evidencias y Verificación Técnica</div>
-              <p data-i18n="privacy.s2Cat3Text">Firma digital manuscrita capturada en pantalla táctil al recepcionar el
-                material, fotografías del estado del precinto de seguridad, pesaje en balanza y número de guía
-                electrónica.</p>
+              <div class="role-box-title" data-i18n="privacy.s2Cat3Title">Evidence and Technical Verification</div>
+              <p data-i18n="privacy.s2Cat3Text">Digital handwritten signature captured on touchscreens upon delivery, photographs of security seal conditions, scale weighing metrics and electronic referral guide numbers.</p>
             </div>
           </div>
         </section>
 
         <!-- Sección 3 -->
         <section id="psec-3" class="legal-section-card">
-          <h2><span class="sec-badge green">03</span> <span data-i18n="privacy.s3Title">Finalidad del Tratamiento de los
-              Datos</span></h2>
-          <p data-i18n="privacy.s3p1">
-            Los datos personales y operacionales recopilados son tratados exclusivamente para fines legítimos,
-            transparentes y directamente vinculados a la prestación del servicio:
-          </p>
+          <h2><span class="sec-badge green">03</span> <span data-i18n="privacy.s3Title">Purpose of Data Processing</span></h2>
+          <p data-i18n="privacy.s3p1">Personal and operational data collected is processed exclusively for legitimate, transparent purposes directly linked to service delivery:</p>
           <ul class="ethics-list">
-            <li><strong data-i18n="privacy.s3Item1Title">Trazabilidad de la Cadena de Custodia:</strong> <span
-                data-i18n="privacy.s3Item1Text">Garantizar el control integral de los materiales de construcción desde
-                su despacho en planta hasta su recepción y verificación en el frente de obra.</span></li>
-            <li><strong data-i18n="privacy.s3Item2Title">Prevención de Fraudes y Mermas:</strong> <span
-                data-i18n="privacy.s3Item2Text">Detectar desvíos de ruta injustificados, apertura no autorizada de
-                precintos o inconsistencias de peso entre la salida y el destino.</span></li>
-            <li><strong data-i18n="privacy.s3Item3Title">Auditoría Contractual y Cumplimiento:</strong> <span
-                data-i18n="privacy.s3Item3Text">Generar actas de recepción con validez técnica para sustentar las
-                valorizaciones de obra ante las empresas supervisoras y entidades contratantes.</span></li>
-            <li><strong data-i18n="privacy.s3Item4Title">Seguridad y Gestión de Incidentes:</strong> <span
-                data-i18n="privacy.s3Item4Text">Atender reportes de discrepancia, mermas por rotura y solicitudes de
-                soporte técnico de los usuarios registrados.</span></li>
+            <li><strong data-i18n="privacy.s3Item1Title">Custody Chain Traceability:</strong> <span
+                data-i18n="privacy.s3Item1Text">Ensure comprehensive tracking of construction materials from plant dispatch to on-site reception and verification.</span></li>
+            <li><strong data-i18n="privacy.s3Item2Title">Fraud and Waste Prevention:</strong> <span
+                data-i18n="privacy.s3Item2Text">Detect unauthorized route deviations, unapproved seal tampering or weight discrepancies between departure and arrival.</span></li>
+            <li><strong data-i18n="privacy.s3Item3Title">Contractual Auditing & Works Compliance:</strong> <span
+                data-i18n="privacy.s3Item3Text">Generate technically sound delivery certificates supporting project valuations for supervisors and contracting entities.</span></li>
+            <li><strong data-i18n="privacy.s3Item4Title">Security and Incident Management:</strong> <span
+                data-i18n="privacy.s3Item4Text">Handle discrepancy reports, breakage losses and technical support requests from registered users.</span></li>
           </ul>
           <div class="callout callout-info">
             <div>
-              <strong data-i18n="privacy.s3NoSaleTitle">Prohibición de Comercialización y Cesión:</strong>
-              <span data-i18n="privacy.s3NoSaleText"> Trazza Labs no vende, no alquila ni cede datos personales a
-                terceras entidades con fines publicitarios o de prospección comercial.</span>
+              <strong data-i18n="privacy.s3NoSaleTitle">Prohibition of Sale or Transfer:</strong>
+              <span data-i18n="privacy.s3NoSaleText"> Trazza Labs does not sell, rent or transfer personal data to third parties for advertising or commercial marketing purposes.</span>
             </div>
           </div>
         </section>
 
         <!-- Sección 4 -->
         <section id="psec-4" class="legal-section-card">
-          <h2><span class="sec-badge green">04</span> <span data-i18n="privacy.s4Title">Medidas de Seguridad de la
-              Información</span></h2>
-          <p data-i18n="privacy.s4Intro">
-            En cumplimiento del principio de seguridad establecido en la Ley Nº 29733, Trazza Labs implementa rigurosas
-            medidas técnicas y organizativas para proteger la confidencialidad e integridad:
-          </p>
+          <h2><span class="sec-badge green">04</span> <span data-i18n="privacy.s4Title">Information Security Measures</span></h2>
+          <p data-i18n="privacy.s4Intro">In compliance with the security principle set forth in Law No. 29733, Trazza Labs implements rigorous technical and organizational measures to safeguard confidentiality and integrity:</p>
           <div class="roles-cards-grid">
             <div class="role-box">
-              <div class="role-box-title" data-i18n="privacy.s4C1Title">Cifrado en Tránsito y Reposo</div>
-              <p data-i18n="privacy.s4C1Text">Comunicaciones protegidas mediante protocolos modernos TLS 1.3 con
-                certificados HTTPS de alta seguridad. Cifrado en reposo para bases de datos mediante AES-256.</p>
+              <div class="role-box-title" data-i18n="privacy.s4C1Title">Encryption in Transit and at Rest</div>
+              <p data-i18n="privacy.s4C1Text">Communications protected via modern TLS 1.3 protocols with high-grade HTTPS certificates. AES-256 encryption at rest for databases.</p>
             </div>
             <div class="role-box">
-              <div class="role-box-title" data-i18n="privacy.s4C2Title">Control de Acceso de Mínimo Privilegio</div>
-              <p data-i18n="privacy.s4C2Text">Implementación estricta de RBAC (Role-Based Access Control), impidiendo
-                que operadores sin debidas atribuciones accedan a datos de otras obras o empresas.</p>
+              <div class="role-box-title" data-i18n="privacy.s4C2Title">Least Privilege Access Control</div>
+              <p data-i18n="privacy.s4C2Text">Strict RBAC implementation preventing unauthorized staff from accessing confidential project data or third-party contractor details.</p>
             </div>
             <div class="role-box">
-              <div class="role-box-title" data-i18n="privacy.s4C3Title">Bitácoras y Trazabilidad Inmutable</div>
-              <p data-i18n="privacy.s4C3Text">Cada acción crítica queda registrada en logs de auditoría inmutables,
-                facilitando la detección de accesos no autorizados o anomalías operativas.</p>
+              <div class="role-box-title" data-i18n="privacy.s4C3Title">Immutable Audit Trails</div>
+              <p data-i18n="privacy.s4C3Text">Critical actions logged in immutable audit records, facilitating rapid detection of intrusion attempts or operational anomalies.</p>
             </div>
             <div class="role-box">
-              <div class="role-box-title" data-i18n="privacy.s4C4Title">Tokenización de Sesiones</div>
-              <p data-i18n="privacy.s4C4Text">Las credenciales no se almacenan en texto plano en el cliente y las
-                sesiones cuentan con expiración automática para salvaguardar cuentas en obra.</p>
+              <div class="role-box-title" data-i18n="privacy.s4C4Title">Session Tokenization</div>
+              <p data-i18n="privacy.s4C4Text">Credentials are never stored in plaintext on the client side, and sessions feature automatic expiration timeouts.</p>
             </div>
           </div>
         </section>
 
         <!-- Sección 5: Derechos ARCO -->
         <section id="psec-5" class="legal-section-card">
-          <h2><span class="sec-badge amber">05</span> <span data-i18n="privacy.s5Title">Ejercicio de Derechos
-              ARCO</span></h2>
-          <p data-i18n="privacy.s5Intro">
-            De conformidad con la Ley Nº 29733 y su Reglamento, los titulares de datos personales tienen derecho a
-            ejercer de manera gratuita sus derechos de Acceso, Rectificación, Cancelación y Oposición (ARCO):
-          </p>
+          <h2><span class="sec-badge amber">05</span> <span data-i18n="privacy.s5Title">Exercise of ARCO Rights</span></h2>
+          <p data-i18n="privacy.s5Intro">In accordance with Law No. 29733 and its Regulations, data subjects have the right to exercise free of charge their Access, Rectification, Cancellation, and Opposition (ARCO) rights:</p>
           <div class="arco-grid">
             <div class="arco-card">
               <div class="arco-letter">A</div>
-              <div class="arco-name" data-i18n="privacy.arcoATitle">Acceso</div>
-              <p class="arco-desc" data-i18n="privacy.arcoADesc">Conocer qué datos personales propios se encuentran
-                registrados en la plataforma y las condiciones de su tratamiento.</p>
+              <div class="arco-name" data-i18n="privacy.arcoATitle">Access</div>
+              <p class="arco-desc" data-i18n="privacy.arcoADesc">Verify what personal data is recorded in the platform and the conditions of its processing.</p>
             </div>
             <div class="arco-card">
               <div class="arco-letter">R</div>
-              <div class="arco-name" data-i18n="privacy.arcoRTitle">Rectificación</div>
-              <p class="arco-desc" data-i18n="privacy.arcoRDesc">Solicitar la actualización, inclusión o corrección de
-                datos personales que resulten inexactos o incompletos.</p>
+              <div class="arco-name" data-i18n="privacy.arcoRTitle">Rectification</div>
+              <p class="arco-desc" data-i18n="privacy.arcoRDesc">Request update, inclusion or correction of inaccurate or incomplete personal information.</p>
             </div>
             <div class="arco-card">
               <div class="arco-letter">C</div>
-              <div class="arco-name" data-i18n="privacy.arcoCTitle">Cancelación</div>
-              <p class="arco-desc" data-i18n="privacy.arcoCDesc">Solicitar la supresión de sus datos cuando hayan dejado
-                de ser necesarios o pertinentes para la finalidad operativa.</p>
+              <div class="arco-name" data-i18n="privacy.arcoCTitle">Cancellation</div>
+              <p class="arco-desc" data-i18n="privacy.arcoCDesc">Request deletion of personal data when it is no longer necessary or relevant for operational purposes.</p>
             </div>
             <div class="arco-card">
               <div class="arco-letter">O</div>
-              <div class="arco-name" data-i18n="privacy.arcoOTitle">Oposición</div>
-              <p class="arco-desc" data-i18n="privacy.arcoODesc">Oponerse al tratamiento de sus datos personales por
-                motivos fundados y legítimos relativos a una situación concreta.</p>
+              <div class="arco-name" data-i18n="privacy.arcoOTitle">Opposition</div>
+              <p class="arco-desc" data-i18n="privacy.arcoODesc">Object to the processing of personal data for legitimate and grounded reasons pertaining to a specific situation.</p>
             </div>
           </div>
 
           <div class="callout callout-info" style="margin-top: 16px;">
             <div>
-              <strong data-i18n="privacy.procTitle">Procedimiento y Canal Formal de Atención ARCO:</strong>
-              <p style="margin: 4px 0;" data-i18n="privacy.procDesc">Para ejercer cualquiera de sus derechos, remita una
-                solicitud por escrito dirigida al Oficial de Privacidad de Trazza Labs al correo:
-                <strong>privacidad@vigia.pe</strong> adjuntando copia de su documento de identidad.
-              </p>
-              <small data-i18n="privacy.procTime">Plazos de ley: Las solicitudes de acceso se atienden en un plazo
-                máximo de 20 días hábiles; rectificación, cancelación u oposición en 10 días hábiles conforme al D.S. Nº
-                003-2013-JUS.</small>
+              <strong data-i18n="privacy.procTitle">Formal ARCO Procedure and Contact Channel:</strong>
+              <p style="margin: 4px 0;" data-i18n="privacy.procDesc">To exercise any rights, send a written request to Trazza Labs’ Privacy Officer at: <strong>privacidad@vigia.pe</strong> attaching a copy of your ID document.</p>
+              <small data-i18n="privacy.procTime">Statutory response times: Access requests answered in max 20 business days; rectification, cancellation or opposition in 10 business days per Supreme Decree 003-2013-JUS.</small>
             </div>
           </div>
         </section>
 
         <!-- Sección 6 -->
         <section id="psec-6" class="legal-section-card">
-          <h2><span class="sec-badge green">06</span> <span data-i18n="privacy.s6Title">Periodo de Conservación de
-              Datos</span></h2>
-          <p data-i18n="privacy.s6p1">
-            Los datos personales se conservarán mientras dure la relación contractual o laboral que justifica el uso de
-            la plataforma Vigía y durante la ejecución del proyecto de construcción correspondiente.
-          </p>
-          <p data-i18n="privacy.s6p2">
-            Posteriormente, los registros de auditoría, despachos y actas de recepción se mantendrán debidamente
-            bloqueados durante los plazos legalmente exigibles para la atención de responsabilidades tributarias ante la
-            SUNAT (5 años) y responsabilidades contractuales civiles de acuerdo al Código Civil Peruano (10 años para
-            vicios y peritajes de obras). Transcurrido dicho plazo, se procederá a su eliminación segura o anonimización
-            irreversible.
-          </p>
+          <h2><span class="sec-badge green">06</span> <span data-i18n="privacy.s6Title">Data Retention Period</span></h2>
+          <p data-i18n="privacy.s6p1">Personal data will be kept for the duration of the contractual or employment relationship justifying platform use and during project execution.</p>
+          <p data-i18n="privacy.s6p2">Subsequently, audit records, dispatches and delivery logs are kept securely locked during statutory limitation periods for SUNAT tax reviews (5 years) and Peruvian Civil Code contractor liability (10 years for structural defects). Afterwards, data is securely erased or irreversibly anonymized.</p>
         </section>
 
         <!-- Sección 7 -->
         <section id="psec-7" class="legal-section-card">
-          <h2><span class="sec-badge green">07</span> <span data-i18n="privacy.s7Title">Canales de Contacto y Autoridad
-              Competente</span></h2>
-          <p data-i18n="privacy.s7p1">
-            Para cualquier consulta, reclamo o sugerencia relativa a la presente Política de Privacidad y Seguridad,
-            puede comunicarse a través del correo <strong>privacidad@vigia.pe</strong> o en la sede corporativa de
-            Trazza Labs ubicada en Lima, Perú.
-          </p>
-          <p data-i18n="privacy.s7p2">
-            Si considera que su derecho a la protección de datos no ha sido debidamente atendido, tiene la facultad de
-            acudir a la Autoridad Nacional de Protección de Datos Personales (ANPDP), adscrita a la Dirección General de
-            Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Ministerio de Justicia y
-            Derechos Humanos (MINJUS).
-          </p>
+          <h2><span class="sec-badge green">07</span> <span data-i18n="privacy.s7Title">Contact Channels and Competent Authority</span></h2>
+          <p data-i18n="privacy.s7p1">For inquiries, complaints or suggestions regarding this policy, contact <strong>privacidad@vigia.pe</strong> or visit Trazza Labs corporate headquarters in Lima, Peru.</p>
+          <p data-i18n="privacy.s7p2">If you consider your data protection rights inadequately addressed, you may file a complaint with the National Authority for Personal Data Protection (ANPDP) under MINJUS.</p>
         </section>
 
       </div>
@@ -322,12 +246,11 @@
       <!-- CTA Card al pie de página -->
       <div class="legal-cta-card">
         <div class="legal-cta-text">
-          <h3 data-i18n="privacy.ctaTitle">¿Deseas revisar los términos de uso y el marco ético profesional?</h3>
-          <p data-i18n="privacy.ctaDesc">Revisa nuestros Términos y Condiciones de Uso del Servicio y los Códigos Éticos
-            ACM/IEEE y CIP.</p>
+          <h3 data-i18n="privacy.ctaTitle">Do you want to review the terms of service and ethical framework?</h3>
+          <p data-i18n="privacy.ctaDesc">Review our Terms and Conditions of Service and the ACM/IEEE & CIP Codes of Ethics.</p>
         </div>
         <a href="terminos-y-condiciones.html" class="btn btn-primary">
-          <span data-i18n="privacy.ctaBtn">Ver Términos y Condiciones</span> <span class="arrow">→</span>
+          <span data-i18n="privacy.ctaBtn">View Terms and Conditions</span> <span class="arrow">→</span>
         </a>
       </div>
 
@@ -341,63 +264,53 @@
       <div class="footer-brand">
         <div class="brand brand-light">
           <span class="brand-name">Vigia</span>
-          <span class="brand-tag" data-i18n="brand.tag">CONSTRUYE<br />CON VISIÓN</span>
+          <span class="brand-tag" data-i18n="brand.tag">BUILD<br />WITH VISION</span>
         </div>
-        <p data-i18n="footer.desc">Tecnología para una construcción más eficiente, transparente y segura en todo el
-          Perú.</p>
-        <ul class="socials" data-i18n-aria-label="footer.socialLabel" aria-label="Redes sociales">
-          <li><a href="#" aria-label="LinkedIn">in</a></li>
-          <li><a href="#" aria-label="YouTube">▶</a></li>
-          <li><a href="#" aria-label="Email">✉</a></li>
+        <p data-i18n="footer.desc">Technology for more efficient, transparent and safe construction all across Peru.</p>
+        <ul class="socials" data-i18n-aria-label="footer.socialLabel" aria-label="Social networks">
+          <li><a href="https://youtu.be/RjaLFXTpLvg" target="_blank" rel="noopener" data-i18n-aria-label="footer.youtube" aria-label="Watch the product video on YouTube"><span aria-hidden="true">▶</span></a></li>
+          <li><a href="mailto:contacto@vigia.pe" data-i18n-aria-label="footer.email" aria-label="Send an email to Vigía"><span aria-hidden="true">✉</span></a></li>
         </ul>
-        <p class="strip-line"><span class="strip-dash"></span> <span data-i18n="strip.allPeru">EN TODO EL PERÚ</span>
+        <p class="strip-line"><span class="strip-dash"></span> <span data-i18n="strip.allPeru">ALL ACROSS PERU</span>
         </p>
       </div>
 
       <div class="footer-col">
-        <h4 data-i18n="footer.product">Producto</h4>
+        <h4 data-i18n="footer.product">Product</h4>
         <ul>
-          <li><a href="index.html#como-funciona" data-i18n="nav.how">Cómo funciona</a></li>
-          <li><a href="index.html#beneficios" data-i18n="nav.benefits">Beneficios</a></li>
-          <li><a href="index.html#planes" data-i18n="nav.plans">Planes</a></li>
+          <li><a href="index.html#como-funciona" data-i18n="nav.how">How it works</a></li><li><a href="index.html#soluciones" data-i18n="nav.solutions">Solutions</a></li>
+          <li><a href="index.html#beneficios" data-i18n="nav.benefits">Benefits</a></li>
+          <li><a href="index.html#planes" data-i18n="nav.plans">Plans</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h4 data-i18n="footer.company">Empresa</h4>
+        <h4 data-i18n="footer.company">Company</h4>
         <ul>
-          <li><a href="index.html#equipo" data-i18n="nav.team">Equipo</a></li>
-          <li><a href="index.html#contacto" data-i18n="nav.contact">Contacto</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4 data-i18n="footer.support">Soporte</h4>
-        <ul>
-          <li><a href="#" data-i18n="footer.faq">Preguntas frecuentes</a></li>
-          <li><a href="#" data-i18n="footer.help">Ayuda</a></li>
+          <li><a href="index.html#equipo" data-i18n="nav.team">Team</a></li>
+          <li><a href="index.html#contacto" data-i18n="nav.contact">Contact</a></li>
         </ul>
       </div>
       <div class="footer-col">
         <h4 data-i18n="footer.legal">Legal</h4>
         <ul>
-          <li><a href="terminos-y-condiciones.html" data-i18n="footer.terms">Términos y condiciones</a></li>
-          <li><a href="politica-de-privacidad.html" data-i18n="footer.privacy">Política de privacidad</a></li>
+          <li><a href="terminos-y-condiciones.html" data-i18n="footer.terms">Terms and conditions</a></li>
+          <li><a href="politica-de-privacidad.html" data-i18n="footer.privacy">Privacy and security policy</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h4 data-i18n="footer.contactUs">Contáctanos</h4>
+        <h4 data-i18n="footer.contactUs">Contact us</h4>
         <ul class="contact-list">
-          <li data-i18n="footer.location">📍 Lima, Perú</li>
-          <li>✉ contacto@vigia.pe</li>
-          <li>📞 +51 999 123 456</li>
+          <li data-i18n="footer.location">📍 Lima, Peru</li>
+          <li><span aria-hidden="true">✉</span> <a href="mailto:contacto@vigia.pe">contacto@vigia.pe</a></li>
+          <li><span aria-hidden="true">📞</span> +51 999 123 456</li>
         </ul>
       </div>
     </div>
 
     <div class="footer-bottom">
       <div class="container footer-bottom-inner">
-        <span data-i18n="footer.rights">© 2026 Vigía. Todos los derechos reservados.</span>
-        <span class="right"><span class="strip-dash"></span> <span data-i18n="strip.trust">TRANSPARENCIA QUE CONSTRUYE
-            CONFIANZA</span></span>
+        <span data-i18n="footer.rights">© 2026 Vigía. All rights reserved.</span>
+        <span class="right"><span class="strip-dash"></span> <span data-i18n="strip.trust">TRANSPARENCY THAT BUILDS TRUST</span></span>
       </div>
     </div>
   </footer>

@@ -5,10 +5,12 @@
 (function () {
   'use strict';
 
-  // ---------- Language (ES / EN) ----------
-  var LANG_STORAGE_KEY = 'vigia.landing.lang';
+  // ---------- Language (EN by default / ES) ----------
+  // A new key: older visits stored 'es' when it was the default language.
+  var LANG_STORAGE_KEY = 'vigia.landing.locale';
+  var DEFAULT_LANG = 'en';
   var dictionaries = window.VIGIA_I18N || { en: {}, es: {} };
-  var currentLang = 'es';
+  var currentLang = DEFAULT_LANG;
 
   var textNodes = document.querySelectorAll('[data-i18n]');
   var attributeBindings = [
@@ -19,26 +21,26 @@
     { selector: '[data-i18n-title]', data: 'i18nTitle', attr: 'title' }
   ];
 
-  // Spanish is the text written in index.html: keep it as the "es" dictionary.
+  // English is the text written in the HTML: keep it as the "en" dictionary.
   textNodes.forEach(function (el) {
     var key = el.dataset.i18n;
-    if (!(key in dictionaries.es)) dictionaries.es[key] = el.innerHTML;
+    if (!(key in dictionaries.en)) dictionaries.en[key] = el.innerHTML;
   });
   attributeBindings.forEach(function (binding) {
     document.querySelectorAll(binding.selector).forEach(function (el) {
       var key = el.dataset[binding.data];
-      if (!(key in dictionaries.es)) dictionaries.es[key] = el.getAttribute(binding.attr);
+      if (!(key in dictionaries.en)) dictionaries.en[key] = el.getAttribute(binding.attr);
     });
   });
 
   function t(key) {
     var dict = dictionaries[currentLang] || {};
-    return key in dict ? dict[key] : (dictionaries.es[key] || key);
+    return key in dict ? dict[key] : (dictionaries.en[key] || key);
   }
 
   function applyLanguage(lang) {
-    currentLang = dictionaries[lang] ? lang : 'es';
-    document.documentElement.lang = currentLang;
+    currentLang = dictionaries[lang] ? lang : DEFAULT_LANG;
+    document.documentElement.lang = currentLang === 'es' ? 'es-419' : 'en';
 
     textNodes.forEach(function (el) {
       var value = t(el.dataset.i18n);
@@ -67,9 +69,12 @@
     });
   });
 
-  var savedLang = null;
-  try { savedLang = localStorage.getItem(LANG_STORAGE_KEY); } catch (e) { /* storage unavailable */ }
-  if (savedLang && savedLang !== 'es') applyLanguage(savedLang);
+  // ?lang=es links to the Spanish version; otherwise the visitor's last choice applies.
+  var requestedLang = new URLSearchParams(window.location.search).get('lang');
+  if (!requestedLang) {
+    try { requestedLang = localStorage.getItem(LANG_STORAGE_KEY); } catch (e) { /* storage unavailable */ }
+  }
+  if (requestedLang && requestedLang !== DEFAULT_LANG) applyLanguage(requestedLang);
 
   // ---------- Mobile menu toggle ----------
   var menuToggle = document.getElementById('menuToggle');
@@ -89,6 +94,12 @@
 
     mainNav.addEventListener('click', function (e) {
       if (e.target.matches('.nav-link')) setMenuOpen(false);
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key !== 'Escape' || !mainNav.classList.contains('open')) return;
+      setMenuOpen(false);
+      menuToggle.focus();
     });
   }
 
@@ -125,7 +136,8 @@
   updateToTop();
 
   toTop.addEventListener('click', function () {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
   });
 
   // ---------- Active section highlight in nav (scroll-spy) ----------
@@ -168,6 +180,20 @@
       message: { input: document.getElementById('contactMessage'), err: document.getElementById('contactMessageError') }
     };
     var pendingRequestId = null;
+
+    // "Choose plan" and the segment buttons arrive at the form with the option already selected.
+    document.querySelectorAll('[data-plan], [data-segment]').forEach(function (link) {
+      link.addEventListener('click', function () {
+        if (link.dataset.plan) fieldMap.plan.input.value = link.dataset.plan;
+        if (link.dataset.segment) fieldMap.segment.input.value = link.dataset.segment;
+        pendingRequestId = null;
+        setFieldError(link.dataset.plan ? 'plan' : 'segment', '');
+      });
+    });
+
+    // The API accepts STARTER, PRO, ENTERPRISE or CUSTOM as plan codes. The page sells a
+    // monthly and an annual plan, so those two travel as a line at the end of the message.
+    var PLAN_NOTES = { MONTHLY: 'contact.planMonthlyNote', ANNUAL: 'contact.planAnnualNote' };
 
     function newUuid() {
       if (window.crypto && typeof window.crypto.randomUUID === 'function') return window.crypto.randomUUID();
@@ -232,6 +258,12 @@
       if (!isEmailValid(payload.email)) fail('email', 'contact.errRequiredEmail');
       if (!payload.segment) fail('segment', 'contact.errRequiredSegment');
       if (payload.message.length < 10) fail('message', 'contact.errRequiredMessage');
+
+      var noteKey = PLAN_NOTES[payload.plan];
+      if (noteKey) {
+        payload.plan = null;
+        payload.message += '\n\n' + t(noteKey);
+      }
 
       return { payload: payload, firstInvalid: firstInvalid };
     }
