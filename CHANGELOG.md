@@ -1,7 +1,8 @@
 # Changelog
 
-## [Unreleased] - 1.2.0
+## [1.2.0] - 2026-11-30
 
+- Update the About the Team video.
 - Make English the default language, with Latin American Spanish as the alternative.
 - Add solutions by segment for construction companies and for logistics, transport and warehouses (LP-02, LP-03).
 - Add the subscription contact form connected to the Vigía API (LP-04, TS-06).
