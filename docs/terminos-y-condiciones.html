@@ -1,50 +1,55 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title data-i18n="terms.metaTitle">Términos y Condiciones | Vigía</title>
+  <title data-i18n="terms.metaTitle">Terms and Conditions | Vigía</title>
   <meta name="description" data-i18n-content="terms.metaDesc"
-    content="Términos y Condiciones de Uso del Servicio de la plataforma Vigía, compromiso deontológico ACM/IEEE y CIP." />
+    content="Terms and Conditions of Service of the Vigía platform, ACM/IEEE and CIP professional ethical commitment." />
   <meta name="keywords" content="términos y condiciones, marco ético ACM IEEE, CIP, Vigía, Trazza Labs" />
   <meta name="author" content="Trazza Labs" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
     rel="stylesheet" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 
 <body>
 
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
+
   <!-- ================= HEADER ================= -->
   <header class="site-header" id="top">
     <div class="container header-inner">
-      <a href="index.html#top" class="brand" data-i18n-aria-label="header.brandLabel" aria-label="Vigía — Inicio">
+      <a href="index.html#top" class="brand" data-i18n-aria-label="header.brandLabel" aria-label="Vigía — Home">
         <span class="brand-name">Vigia</span>
-        <span class="brand-tag" data-i18n="brand.tag">CONSTRUYE<br />CON VISIÓN</span>
+        <span class="brand-tag" data-i18n="brand.tag">BUILD<br />WITH VISION</span>
       </a>
 
-      <nav class="main-nav" id="mainNav" data-i18n-aria-label="header.navLabel" aria-label="Navegación principal">
-        <a href="index.html#top" class="nav-link" data-i18n="nav.home">Inicio</a>
-        <a href="index.html#como-funciona" class="nav-link" data-i18n="nav.how">Cómo funciona</a>
-        <a href="index.html#beneficios" class="nav-link" data-i18n="nav.benefits">Beneficios</a>
-        <a href="index.html#planes" class="nav-link" data-i18n="nav.plans">Planes</a>
-        <a href="index.html#equipo" class="nav-link" data-i18n="nav.team">Equipo</a>
-        <a href="index.html#contacto" class="nav-link" data-i18n="nav.contact">Contacto</a>
+      <nav class="main-nav" id="mainNav" data-i18n-aria-label="header.navLabel" aria-label="Main navigation">
+        <a href="index.html#top" class="nav-link" data-i18n="nav.home">Home</a>
+        <a href="index.html#como-funciona" class="nav-link" data-i18n="nav.how">How it works</a>
+        <a href="index.html#soluciones" class="nav-link" data-i18n="nav.solutions">Solutions</a>
+        <a href="index.html#beneficios" class="nav-link" data-i18n="nav.benefits">Benefits</a>
+        <a href="index.html#planes" class="nav-link" data-i18n="nav.plans">Plans</a>
+        <a href="index.html#equipo" class="nav-link" data-i18n="nav.team">Team</a>
+        <a href="index.html#contacto" class="nav-link" data-i18n="nav.contact">Contact</a>
+        <a href="https://vigia-frontend-8084.web.app/?v=2.1.0#/iam/sign-in" class="nav-link nav-signin" data-i18n="header.signIn">Sign in</a>
       </nav>
 
       <div class="header-actions">
-        <div class="lang-switch" role="group" data-i18n-aria-label="header.languageLabel" aria-label="Idioma">
-          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
-          <span class="lang-sep">|</span>
-          <button type="button" class="lang-btn active" data-lang="es" aria-pressed="true">ES</button>
+        <div class="lang-switch" role="group" data-i18n-aria-label="header.languageLabel" aria-label="Language">
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+          <span class="lang-sep" aria-hidden="true">|</span>
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
         </div>
-        <a href="https://vigia-frontend-8084.web.app" class="btn btn-outline" data-i18n="header.signIn">Iniciar
-          sesión</a>
+        <a href="index.html#contacto" class="btn btn-primary btn-demo" data-i18n="header.demo">Request demo</a>
+        <a href="https://vigia-frontend-8084.web.app/?v=2.1.0#/iam/sign-in" class="btn btn-outline btn-signin" data-i18n="header.signIn">Sign in</a>
         <button type="button" class="menu-toggle" id="menuToggle" data-i18n-aria-label="header.openMenu"
-          aria-label="Abrir menú" aria-expanded="false">
+          aria-label="Open menu" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
       </div>
@@ -52,20 +57,20 @@
   </header>
 
   <!-- ================= MAIN LEGAL CONTENT ================= -->
-  <main class="legal-main">
+  <main class="legal-main" id="main">
     <div class="container">
 
       <!-- Breadcrumbs & Print Action -->
       <div class="legal-breadcrumb-bar">
-        <nav class="legal-breadcrumb" data-i18n-aria-label="legal.breadcrumbLabel" aria-label="Migas de pan">
-          <a href="index.html" data-i18n="nav.home">Inicio</a>
+        <nav class="legal-breadcrumb" data-i18n-aria-label="legal.breadcrumbLabel" aria-label="Breadcrumb">
+          <a href="index.html" data-i18n="nav.home">Home</a>
           <span>/</span>
           <span data-i18n="footer.legal">Legal</span>
           <span>/</span>
-          <strong data-i18n="terms.title">Términos y condiciones</strong>
+          <strong data-i18n="terms.title">Terms and conditions</strong>
         </nav>
         <button type="button" class="btn-print" onclick="window.print()">
-          <span data-i18n="terms.print">Imprimir / Guardar PDF</span>
+          <span data-i18n="terms.print">Print / Save PDF</span>
         </button>
       </div>
 
@@ -73,44 +78,34 @@
       <div class="legal-header-card">
         <div class="legal-badges">
           <span class="legal-badge badge-blue">Vigía SaaS • Trazza Labs</span>
-          <span class="legal-badge badge-gray" data-i18n="terms.badgeVersion">Versión 1.2</span>
-          <span class="legal-badge badge-amber" data-i18n="terms.badgeAcm">Código Ético ACM / IEEE</span>
-          <span class="legal-badge badge-green" data-i18n="terms.badgeCip">Código Ético CIP</span>
+          <span class="legal-badge badge-gray" data-i18n="terms.badgeVersion">Version 1.2</span>
+          <span class="legal-badge badge-amber" data-i18n="terms.badgeAcm">ACM / IEEE Code of Ethics</span>
+          <span class="legal-badge badge-green" data-i18n="terms.badgeCip">CIP Code of Ethics</span>
         </div>
-        <p class="eyebrow" data-i18n="terms.eyebrow">MARCO CONTRACTUAL Y DEONTOLÓGICO</p>
-        <h1 class="legal-title" data-i18n="terms.headerTitle">Términos y Condiciones de Uso del Servicio</h1>
-        <p class="legal-subtitle" data-i18n="terms.headerSubtitle">
-          Condiciones contractuales, responsabilidades de rol y marco ético profesional para la plataforma Vigía.
-        </p>
+        <p class="eyebrow" data-i18n="terms.eyebrow">CONTRACTUAL AND ETHICAL FRAMEWORK</p>
+        <h1 class="legal-title" data-i18n="terms.headerTitle">Terms and Conditions of Service</h1>
+        <p class="legal-subtitle" data-i18n="terms.headerSubtitle">Contractual conditions, role responsibilities and professional ethical framework for the Vigía platform.</p>
         <div class="legal-meta">
-          <span data-i18n="terms.updated">Última actualización: 27 de Octubre de 2026</span>
+          <span data-i18n="terms.updated">📅 Last updated: October 27, 2026</span>
           <span>&bull;</span>
-          <span data-i18n="terms.jurisdiction">Lima, República del Perú</span>
+          <span data-i18n="terms.jurisdiction">📍 Lima, Republic of Peru</span>
         </div>
       </div>
 
       <!-- Tabla de Contenido Rápido (TOC) -->
-      <nav class="legal-toc" data-i18n-aria-label="terms.tocLabel" aria-label="Índice de secciones">
+      <nav class="legal-toc" data-i18n-aria-label="terms.tocLabel" aria-label="Section index">
         <div class="legal-toc-title">
-          <span data-i18n="terms.tocTitle">Índice del documento</span>
+          <span data-i18n="terms.tocTitle">Document Index</span>
         </div>
         <div class="legal-toc-grid">
-          <a href="#sec-1" class="toc-link"><span class="toc-num">01</span> <span data-i18n="terms.nav1">Objeto y
-              Ámbito</span></a>
-          <a href="#sec-2" class="toc-link"><span class="toc-num">02</span> <span data-i18n="terms.nav2">Marco Ético
-              ACM/IEEE y CIP</span></a>
-          <a href="#sec-3" class="toc-link"><span class="toc-num">03</span> <span data-i18n="terms.nav3">Cuentas y Roles
-              RBAC</span></a>
-          <a href="#sec-4" class="toc-link"><span class="toc-num">04</span> <span data-i18n="terms.nav4">Conductas
-              Prohibidas</span></a>
-          <a href="#sec-5" class="toc-link"><span class="toc-num">05</span> <span data-i18n="terms.nav5">Integridad y
-              Auditoría</span></a>
-          <a href="#sec-6" class="toc-link"><span class="toc-num">06</span> <span data-i18n="terms.nav6">Propiedad
-              Intelectual</span></a>
-          <a href="#sec-7" class="toc-link"><span class="toc-num">07</span> <span data-i18n="terms.nav7">Disponibilidad
-              y SLA</span></a>
-          <a href="#sec-8" class="toc-link"><span class="toc-num">08</span> <span data-i18n="terms.nav8">Ley y
-              Jurisdicción</span></a>
+          <a href="#sec-1" class="toc-link"><span class="toc-num">01</span> <span data-i18n="terms.nav1">Purpose & Scope</span></a>
+          <a href="#sec-2" class="toc-link"><span class="toc-num">02</span> <span data-i18n="terms.nav2">Ethical Framework ACM/IEEE & CIP</span></a>
+          <a href="#sec-3" class="toc-link"><span class="toc-num">03</span> <span data-i18n="terms.nav3">Accounts & RBAC Roles</span></a>
+          <a href="#sec-4" class="toc-link"><span class="toc-num">04</span> <span data-i18n="terms.nav4">Prohibited Conduct</span></a>
+          <a href="#sec-5" class="toc-link"><span class="toc-num">05</span> <span data-i18n="terms.nav5">Integrity & Audit</span></a>
+          <a href="#sec-6" class="toc-link"><span class="toc-num">06</span> <span data-i18n="terms.nav6">Intellectual Property</span></a>
+          <a href="#sec-7" class="toc-link"><span class="toc-num">07</span> <span data-i18n="terms.nav7">Availability & SLA</span></a>
+          <a href="#sec-8" class="toc-link"><span class="toc-num">08</span> <span data-i18n="terms.nav8">Law & Jurisdiction</span></a>
         </div>
       </nav>
 
@@ -119,87 +114,51 @@
 
         <!-- Sección 1 -->
         <section id="sec-1" class="legal-section-card">
-          <h2><span class="sec-badge">01</span> <span data-i18n="terms.s1Title">Objeto y Ámbito de Aplicación</span>
+          <h2><span class="sec-badge">01</span> <span data-i18n="terms.s1Title">Purpose and Scope of Application</span>
           </h2>
-          <p data-i18n="terms.s1p1">
-            Vigía es una plataforma web desarrollada por Trazza Labs orientada a la supervisión, trazabilidad y cadena
-            de custodia en tiempo real de materiales de construcción (tales como cemento, áridos, acero corrugado y
-            concreto premezclado) en proyectos civiles e industriales en la República del Perú.
-          </p>
-          <p data-i18n="terms.s1p2">
-            El acceso y utilización de la plataforma Vigía atribuye la condición de usuario e implica la aceptación
-            plena, expresa y sin reservas de todas las disposiciones contenidas en estos Términos y Condiciones.
-            Cualquier persona u organización que no acepte estos términos obligatorios y vinculantes deberá abstenerse
-            de utilizar el servicio.
-          </p>
+          <p data-i18n="terms.s1p1">Vigía is a web platform developed by Trazza Labs aimed at real-time supervision, traceability and custody chain tracking of construction materials (such as cement, aggregates, corrugated rebar and ready-mix concrete) in civil and industrial projects across the Republic of Peru.</p>
+          <p data-i18n="terms.s1p2">Accessing and using the Vigía platform establishes the condition of user and implies full, express and unreserved acceptance of all provisions contained in these Terms and Conditions. Any individual or organization that does not accept these mandatory and binding terms must refrain from using the service.</p>
           <div class="callout callout-info">
             <div>
-              <strong data-i18n="terms.s1CalloutTitle">Ámbito Operativo:</strong>
-              <span data-i18n="terms.s1CalloutText"> Vigía opera como sistema de registro de cadena de custodia,
-                integrando telemetría satelital, pesaje en balanza de obra, verificación documental contra guías de
-                remisión electrónicas y control de mermas o incidencias.</span>
+              <strong data-i18n="terms.s1CalloutTitle">Operational Scope:</strong>
+              <span data-i18n="terms.s1CalloutText"> Vigía operates as a custody chain registry system, integrating satellite telemetry, on-site scale weighing, document verification against electronic referral guides and waste/incident control.</span>
             </div>
           </div>
         </section>
 
         <!-- Sección 2: Marco Ético ACM/IEEE y CIP -->
         <section id="sec-2" class="legal-section-card">
-          <h2><span class="sec-badge amber">02</span> <span data-i18n="terms.s2Title">Marco Ético y Profesional (ACM /
-              IEEE y CIP)</span></h2>
-          <p data-i18n="terms.s2Intro">
-            En concordancia con los criterios de acreditación internacional ABET para programas de ingeniería y las
-            directrices deontológicas peruanas, el diseño, despliegue y operación de Vigía se fundamentan estrictamente
-            en los códigos de ética profesional reconocidos en la industria:
-          </p>
+          <h2><span class="sec-badge amber">02</span> <span data-i18n="terms.s2Title">Professional Ethical Framework (ACM / IEEE & CIP)</span></h2>
+          <p data-i18n="terms.s2Intro">In accordance with ABET international accreditation criteria for engineering programs and Peruvian deontological guidelines, the design, deployment and operation of Vigía are strictly based on recognized industry professional ethical codes:</p>
 
           <div class="ethics-grid">
             <!-- ACM / IEEE -->
             <div class="ethics-box acm">
-              <div class="ethics-box-title" data-i18n="terms.s2AcmTitle">Código de Ética y Práctica Profesional ACM /
-                IEEE-CS</div>
-              <p class="ethics-box-desc" data-i18n="terms.s2AcmDesc">
-                La práctica de ingeniería de software en Vigía se rige por los principios del Código conjunto ACM/IEEE,
-                enfatizando la salvaguarda de la vida, la salud y la seguridad pública:
-              </p>
+              <div class="ethics-box-title" data-i18n="terms.s2AcmTitle">ACM / IEEE-CS Software Engineering Code of Ethics</div>
+              <p class="ethics-box-desc" data-i18n="terms.s2AcmDesc">Software engineering practice in Vigía is governed by the principles of the joint ACM/IEEE Code, emphasizing the protection of human life, health and public safety:</p>
               <ul class="ethics-list">
-                <li><strong data-i18n="terms.s2Acm1Title">Interés Público (Principio 1):</strong> <span
-                    data-i18n="terms.s2Acm1Text">Garantizar que las obras civiles cuenten con materiales certificados e
-                    inalterados, anteponiendo la seguridad estructural de la población sobre cualquier conveniencia
-                    económica.</span></li>
-                <li><strong data-i18n="terms.s2Acm2Title">Cliente y Empleador (Principio 2):</strong> <span
-                    data-i18n="terms.s2Acm2Text">Actuar con lealtad y transparencia hacia los contratistas y
-                    supervisores, custodiando la confidencialidad sin encubrir irregularidades técnicas.</span></li>
-                <li><strong data-i18n="terms.s2Acm3Title">Producto e Integridad (Principio 3):</strong> <span
-                    data-i18n="terms.s2Acm3Text">Mantener rigurosos estándares de exactitud en los registros de pesaje,
-                    actas de recepción y evidencias de no conformidad, garantizando que el software no falsee
-                    resultados.</span></li>
-                <li><strong data-i18n="terms.s2Acm4Title">Juicio Profesional (Principio 4):</strong> <span
-                    data-i18n="terms.s2Acm4Text">Preservar la integridad técnica e independencia en la emisión de
-                    dictámenes de discrepancia, rechazando cualquier intento de manipulación o coacción.</span></li>
+                <li><strong data-i18n="terms.s2Acm1Title">Public Interest (Principle 1):</strong> <span
+                    data-i18n="terms.s2Acm1Text">Ensure that civil works receive certified, unaltered materials, placing public structural safety above any economic interest.</span></li>
+                <li><strong data-i18n="terms.s2Acm2Title">Client and Employer (Principle 2):</strong> <span
+                    data-i18n="terms.s2Acm2Text">Act with loyalty and transparency toward contractors and supervisors, safeguarding confidentiality without concealing technical irregularities.</span></li>
+                <li><strong data-i18n="terms.s2Acm3Title">Product & Integrity (Principle 3):</strong> <span
+                    data-i18n="terms.s2Acm3Text">Maintain rigorous standards of accuracy in weighing logs, reception certificates and discrepancy records, ensuring that the software does not falsify results.</span></li>
+                <li><strong data-i18n="terms.s2Acm4Title">Professional Judgment (Principle 4):</strong> <span
+                    data-i18n="terms.s2Acm4Text">Preserve technical integrity and independence when issuing discrepancy reports, rejecting any attempt at manipulation or coercion.</span></li>
               </ul>
             </div>
 
             <!-- CIP -->
             <div class="ethics-box cip">
-              <div class="ethics-box-title" data-i18n="terms.s2CipTitle">Código de Ética del Colegio de Ingenieros del
-                Perú (CIP)</div>
-              <p class="ethics-box-desc" data-i18n="terms.s2CipDesc">
-                En el ejercicio técnico dentro del territorio peruano, los usuarios y desarrolladores asumen el
-                compromiso de honrar los mandatos del Colegio de Ingenieros del Perú:
-              </p>
+              <div class="ethics-box-title" data-i18n="terms.s2CipTitle">Colegio de Ingenieros del Perú (CIP) Code of Ethics</div>
+              <p class="ethics-box-desc" data-i18n="terms.s2CipDesc">In technical practice within Peruvian territory, users and developers commit to honoring the mandates of the Colegio de Ingenieros del Perú:</p>
               <ul class="ethics-list">
-                <li><strong data-i18n="terms.s2Cip1Title">Probidad y Veracidad:</strong> <span
-                    data-i18n="terms.s2Cip1Text">Consagrar el ejercicio profesional a la verdad objetiva, registrando en
-                    los libros de obra y en la plataforma datos técnicos fidedignos sin adulteración de cubicaje o
-                    peso.</span></li>
-                <li><strong data-i18n="terms.s2Cip2Title">Defensa del Interés Colectivo:</strong> <span
-                    data-i18n="terms.s2Cip2Text">Proteger la calidad y durabilidad de las obras públicas y privadas,
-                    coadyuvando a prevenir vicios ocultos derivados de materiales deficientes o recepciones
-                    fraudulentas.</span></li>
-                <li><strong data-i18n="terms.s2Cip3Title">Rechazo a la Corrupción:</strong> <span
-                    data-i18n="terms.s2Cip3Text">Repudiar activamente cualquier práctica colusoria, soborno o simulación
-                    de recepción de insumos en contravención de la Ley de Contrataciones del Estado y el Código
-                    Penal.</span></li>
+                <li><strong data-i18n="terms.s2Cip1Title">Probity and Truthfulness:</strong> <span
+                    data-i18n="terms.s2Cip1Text">Dedicate professional practice to objective truth, recording reliable technical data in site logbooks and the platform without altering cubing or weight values.</span></li>
+                <li><strong data-i18n="terms.s2Cip2Title">Defense of Collective Interest:</strong> <span
+                    data-i18n="terms.s2Cip2Text">Protect the quality and durability of public and private works, helping prevent latent defects arising from defective materials or fraudulent deliveries.</span></li>
+                <li><strong data-i18n="terms.s2Cip3Title">Rejection of Corruption:</strong> <span
+                    data-i18n="terms.s2Cip3Text">Actively repudiate collusive practices, bribery or simulated deliveries of materials in violation of the State Contracting Law and the Criminal Code.</span></li>
               </ul>
             </div>
           </div>
@@ -207,126 +166,73 @@
 
         <!-- Sección 3 -->
         <section id="sec-3" class="legal-section-card">
-          <h2><span class="sec-badge">03</span> <span data-i18n="terms.s3Title">Cuentas de Usuario y Asignación de
-              Roles</span></h2>
-          <p data-i18n="terms.s3p1">
-            El acceso a la plataforma está regulado mediante un modelo de Control de Acceso Basado en Roles (RBAC). Cada
-            usuario cuenta con un perfil institucional único, credenciales intransferibles y permisos específicos según
-            su función dentro de la cadena logística:
-          </p>
+          <h2><span class="sec-badge">03</span> <span data-i18n="terms.s3Title">User Accounts and Role Assignment</span></h2>
+          <p data-i18n="terms.s3p1">Access to the platform is governed by a Role-Based Access Control (RBAC) model. Each user has a unique corporate profile, non-transferable credentials and specific permissions according to their function within the logistics chain:</p>
           <div class="roles-cards-grid">
             <div class="role-box">
               <div class="role-box-title" data-i18n="terms.s3Role1Title">Supervisor (Admin)</div>
-              <p data-i18n="terms.s3Role1Text">Responsable de la supervisión general, configuración de parámetros
-                operativos, auditoría de discrepancias graves y gestión de geocercas satelitales.</p>
+              <p data-i18n="terms.s3Role1Text">Responsible for overall supervision, operational parameter configuration, auditing major discrepancies and satellite geofence management.</p>
             </div>
             <div class="role-box">
-              <div class="role-box-title" data-i18n="terms.s3Role2Title">Responsable de Almacén</div>
-              <p data-i18n="terms.s3Role2Text">Encargado de la creación de despachos, programación de salidas de
-                materiales, asignación de unidades de transporte y vinculación de dispositivos telemáticos.</p>
+              <div class="role-box-title" data-i18n="terms.s3Role2Title">Warehouse Manager</div>
+              <p data-i18n="terms.s3Role2Text">Responsible for creating dispatches, scheduling material departures, assigning transport units and linking telematics devices.</p>
             </div>
             <div class="role-box">
-              <div class="role-box-title" data-i18n="terms.s3Role3Title">Responsable de Obra</div>
-              <p data-i18n="terms.s3Role3Text">Encargado de la verificación física en el frente de obra, pesaje en
-                balanza, registro fotográfico de precintos, firma del acta de recepción y reporte de discrepancias.</p>
+              <div class="role-box-title" data-i18n="terms.s3Role3Title">Site Manager</div>
+              <p data-i18n="terms.s3Role3Text">Responsible for on-site physical verification, scale weighing, seal photo logging, reception certificate signing and discrepancy reporting.</p>
             </div>
           </div>
         </section>
 
         <!-- Sección 4 -->
         <section id="sec-4" class="legal-section-card">
-          <h2><span class="sec-badge">04</span> <span data-i18n="terms.s4Title">Obligaciones del Usuario y Conductas
-              Prohibidas</span></h2>
-          <p data-i18n="terms.s4p1">
-            Queda estrictamente prohibido a cualquier operador o usuario de la plataforma realizar las siguientes
-            acciones bajo apercibimiento de sanción inmediata y denuncia legal:
-          </p>
+          <h2><span class="sec-badge">04</span> <span data-i18n="terms.s4Title">User Obligations and Prohibited Conduct</span></h2>
+          <p data-i18n="terms.s4p1">All platform operators and users are strictly prohibited from engaging in the following actions, subject to immediate account revocation and legal action:</p>
           <ul class="ethics-list">
-            <li><strong data-i18n="terms.s4pItem1Title">Adulteración de Registros:</strong> <span
-                data-i18n="terms.s4pItem1Text">Ingresar deliberadamente datos falsos sobre tonelajes, cantidades,
-                condiciones de precinto, horarios de llegada o descripciones de materiales recepcionados.</span></li>
-            <li><strong data-i18n="terms.s4pItem2Title">Manipulación Telemática (GPS Spoofing):</strong> <span
-                data-i18n="terms.s4pItem2Text">Simular, falsear o interferir deliberadamente con las coordenadas de
-                localización satelital, geocercas o dispositivos IoT emparejados a las unidades de transporte.</span>
+            <li><strong data-i18n="terms.s4pItem1Title">Record Falsification:</strong> <span
+                data-i18n="terms.s4pItem1Text">Deliberately entering false data regarding tonnages, quantities, seal conditions, arrival times or descriptions of received materials.</span></li>
+            <li><strong data-i18n="terms.s4pItem2Title">Telematics Manipulation (GPS Spoofing):</strong> <span
+                data-i18n="terms.s4pItem2Text">Simulating, falsifying or deliberately tampering with satellite GPS coordinates, geofences or IoT devices paired with transport units.</span>
             </li>
-            <li><strong data-i18n="terms.s4pItem3Title">Suplantación de Identidad y Cesión de Firmas:</strong> <span
-                data-i18n="terms.s4pItem3Text">Firmar actas de recepción utilizando credenciales ajenas o prestar la
-                cuenta a terceros no autorizados por la dirección técnica de obra.</span></li>
-            <li><strong data-i18n="terms.s4pItem4Title">Vulneración de Seguridad:</strong> <span
-                data-i18n="terms.s4pItem4Text">Realizar ingeniería inversa, análisis no autorizado de vulnerabilidades,
-                inyección de código malicioso o denegación de servicio.</span></li>
+            <li><strong data-i18n="terms.s4pItem3Title">Identity Impersonation & Signature Sharing:</strong> <span
+                data-i18n="terms.s4pItem3Text">Signing delivery documents using third-party credentials or transferring account access to unauthorized personnel.</span></li>
+            <li><strong data-i18n="terms.s4pItem4Title">Security Breaches:</strong> <span
+                data-i18n="terms.s4pItem4Text">Engaging in reverse engineering, unauthorized vulnerability scanning, malicious code injection or denial of service attacks.</span></li>
           </ul>
           <div class="callout callout-warning">
             <div>
-              <strong data-i18n="terms.s4WarnTitle">Advertencia Legal:</strong>
-              <span data-i18n="terms.s4WarnText"> Cualquier alteración dolosa de las actas de recepción o guías
-                electrónicas acarreará la inhabilitación del acceso, informe técnico a la supervisión de obra y las
-                acciones civiles y penales correspondientes.</span>
+              <strong data-i18n="terms.s4WarnTitle">Legal Warning:</strong>
+              <span data-i18n="terms.s4WarnText"> Any willful alteration of reception records or electronic shipment documents will result in account termination, notification to construction supervision and civil and criminal liability.</span>
             </div>
           </div>
         </section>
 
         <!-- Sección 5 -->
         <section id="sec-5" class="legal-section-card">
-          <h2><span class="sec-badge">05</span> <span data-i18n="terms.s5Title">Integridad de Datos y Auditoría
-              Operativa</span></h2>
-          <p data-i18n="terms.s5p1">
-            Todos los eventos críticos del ciclo de vida del material —creación del despacho, salida de almacén, cruce
-            de geocercas, pesaje en balanza de obra, registro fotográfico y firma de conformidad— quedan registrados en
-            una bitácora inmutable de auditoría.
-          </p>
-          <p data-i18n="terms.s5p2">
-            Cada registro cuenta con marca de tiempo precisa (timestamp) y trazabilidad asociada al identificador del
-            usuario responsable, impidiendo el repudio o la alteración retroactiva de las evidencias técnicas
-            recolectadas.
-          </p>
+          <h2><span class="sec-badge">05</span> <span data-i18n="terms.s5Title">Data Integrity and Operational Audit</span></h2>
+          <p data-i18n="terms.s5p1">All critical lifecycle events of the material —dispatch creation, warehouse departure, geofence crossing, on-site weighing, photographic evidence and conformity signature— are logged in an immutable audit trail.</p>
+          <p data-i18n="terms.s5p2">Each entry features an exact timestamp and user ID tracking, preventing repudiation or retroactive alteration of collected technical evidence.</p>
         </section>
 
         <!-- Sección 6 -->
         <section id="sec-6" class="legal-section-card">
-          <h2><span class="sec-badge">06</span> <span data-i18n="terms.s6Title">Propiedad Intelectual</span></h2>
-          <p data-i18n="terms.s6p1">
-            Todos los derechos de propiedad intelectual sobre el software Vigía, código fuente, interfaces, logotipos,
-            arquitectura de bases de datos y algoritmos de detección de discrepancias son de propiedad exclusiva de
-            Trazza Labs S.A.C. o de sus respectivos licenciantes.
-          </p>
-          <p data-i18n="terms.s6p2">
-            Se concede a la empresa contratista o entidad usuaria una licencia de uso limitada, no exclusiva e
-            intransferible para fines operacionales durante la vigencia del contrato de prestación de servicios,
-            quedando prohibida su reproducción o explotación comercial no autorizada.
-          </p>
+          <h2><span class="sec-badge">06</span> <span data-i18n="terms.s6Title">Intellectual Property</span></h2>
+          <p data-i18n="terms.s6p1">All intellectual property rights regarding the Vigía software, source code, UI designs, trademarks, database schema and discrepancy detection algorithms are the exclusive property of Trazza Labs S.A.C. or its licensors.</p>
+          <p data-i18n="terms.s6p2">Contractors or client entities are granted a limited, non-exclusive, non-transferable operating license for business purposes during the service agreement term, prohibiting unauthorized reproduction or commercial exploitation.</p>
         </section>
 
         <!-- Sección 7 -->
         <section id="sec-7" class="legal-section-card">
-          <h2><span class="sec-badge">07</span> <span data-i18n="terms.s7Title">Disponibilidad del Servicio y Límites de
-              Responsabilidad</span></h2>
-          <p data-i18n="terms.s7p1">
-            Trazza Labs despliega su infraestructura sobre servicios cloud de alta disponibilidad para garantizar una
-            continuidad operativa ininterrumpida. No obstante, en ubicaciones de obra con conectividad celular
-            deficiente, la plataforma provee soporte para almacenamiento provisional local y sincronización diferida al
-            reanudarse el enlace.
-          </p>
-          <p data-i18n="terms.s7p2">
-            Trazza Labs no se responsabiliza por retrasos derivados de fallas de telecomunicaciones de terceros
-            operadores, cortes fortuitos de energía o fuerza mayor climatológica que impida el tránsito regular de las
-            unidades en carretera.
-          </p>
+          <h2><span class="sec-badge">07</span> <span data-i18n="terms.s7Title">Service Availability and Limitation of Liability</span></h2>
+          <p data-i18n="terms.s7p1">Trazza Labs deploys its infrastructure on high-availability cloud services to ensure continuous operational uptime. In remote job sites with intermittent cellular coverage, the platform supports local provisional storage and deferred synchronization once connectivity resumes.</p>
+          <p data-i18n="terms.s7p2">Trazza Labs shall not be held liable for delays caused by third-party telecom carrier outages, unexpected electrical blackouts or severe weather conditions obstructing regular highway transport.</p>
         </section>
 
         <!-- Sección 8 -->
         <section id="sec-8" class="legal-section-card">
-          <h2><span class="sec-badge">08</span> <span data-i18n="terms.s8Title">Ley Aplicable y Jurisdicción</span></h2>
-          <p data-i18n="terms.s8p1">
-            Los presentes Términos y Condiciones se rigen de manera integral por las leyes de la República del Perú.
-            Para cualquier controversia técnica o legal derivada del uso del servicio, las partes procurarán un
-            entendimiento directo y amistoso mediante trato directo.
-          </p>
-          <p data-i18n="terms.s8p2">
-            En caso de persistir discrepancias no resueltas en trato directo, las partes se someten a los mecanismos de
-            conciliación extrajudicial y, en su defecto, a la competencia de los Jueces y Tribunales del Distrito
-            Judicial de Lima Metropolitana, renunciando a cualquier otro fuero que pudiera corresponderles.
-          </p>
+          <h2><span class="sec-badge">08</span> <span data-i18n="terms.s8Title">Applicable Law and Jurisdiction</span></h2>
+          <p data-i18n="terms.s8p1">These Terms and Conditions are governed in their entirety by the laws of the Republic of Peru. For any dispute arising from the use of the service, the parties shall seek a direct and friendly settlement through negotiation.</p>
+          <p data-i18n="terms.s8p2">Should disputes remain unresolved, the parties submit to extrajudicial conciliation mechanisms and, subsequently, to the exclusive jurisdiction of the Courts of the Judicial District of Metropolitan Lima, waiving any other jurisdiction.</p>
         </section>
 
       </div>
@@ -334,12 +240,11 @@
       <!-- CTA Card al pie de página -->
       <div class="legal-cta-card">
         <div class="legal-cta-text">
-          <h3 data-i18n="terms.ctaTitle">¿Deseas conocer cómo protegemos tus datos personales?</h3>
-          <p data-i18n="terms.ctaDesc">Revisa nuestras Políticas de Privacidad y Seguridad conforme a la Ley Nº 29733
-            del Perú.</p>
+          <h3 data-i18n="terms.ctaTitle">Do you want to know how we protect your personal data?</h3>
+          <p data-i18n="terms.ctaDesc">Review our Privacy and Security Policies in accordance with Peruvian Law No. 29733.</p>
         </div>
         <a href="politica-de-privacidad.html" class="btn btn-primary">
-          <span data-i18n="terms.ctaBtn">Ver Política de Privacidad</span> <span class="arrow">→</span>
+          <span data-i18n="terms.ctaBtn">View Privacy Policy</span> <span class="arrow">→</span>
         </a>
       </div>
 
@@ -353,63 +258,53 @@
       <div class="footer-brand">
         <div class="brand brand-light">
           <span class="brand-name">Vigia</span>
-          <span class="brand-tag" data-i18n="brand.tag">CONSTRUYE<br />CON VISIÓN</span>
+          <span class="brand-tag" data-i18n="brand.tag">BUILD<br />WITH VISION</span>
         </div>
-        <p data-i18n="footer.desc">Tecnología para una construcción más eficiente, transparente y segura en todo el
-          Perú.</p>
-        <ul class="socials" data-i18n-aria-label="footer.socialLabel" aria-label="Redes sociales">
-          <li><a href="#" aria-label="LinkedIn">in</a></li>
-          <li><a href="#" aria-label="YouTube">▶</a></li>
-          <li><a href="#" aria-label="Email">✉</a></li>
+        <p data-i18n="footer.desc">Technology for more efficient, transparent and safe construction all across Peru.</p>
+        <ul class="socials" data-i18n-aria-label="footer.socialLabel" aria-label="Social networks">
+          <li><a href="https://youtu.be/RjaLFXTpLvg" target="_blank" rel="noopener" data-i18n-aria-label="footer.youtube" aria-label="Watch the product video on YouTube"><span aria-hidden="true">▶</span></a></li>
+          <li><a href="mailto:contacto@vigia.pe" data-i18n-aria-label="footer.email" aria-label="Send an email to Vigía"><span aria-hidden="true">✉</span></a></li>
         </ul>
-        <p class="strip-line"><span class="strip-dash"></span> <span data-i18n="strip.allPeru">EN TODO EL PERÚ</span>
+        <p class="strip-line"><span class="strip-dash"></span> <span data-i18n="strip.allPeru">ALL ACROSS PERU</span>
         </p>
       </div>
 
       <div class="footer-col">
-        <h4 data-i18n="footer.product">Producto</h4>
+        <h4 data-i18n="footer.product">Product</h4>
         <ul>
-          <li><a href="index.html#como-funciona" data-i18n="nav.how">Cómo funciona</a></li>
-          <li><a href="index.html#beneficios" data-i18n="nav.benefits">Beneficios</a></li>
-          <li><a href="index.html#planes" data-i18n="nav.plans">Planes</a></li>
+          <li><a href="index.html#como-funciona" data-i18n="nav.how">How it works</a></li><li><a href="index.html#soluciones" data-i18n="nav.solutions">Solutions</a></li>
+          <li><a href="index.html#beneficios" data-i18n="nav.benefits">Benefits</a></li>
+          <li><a href="index.html#planes" data-i18n="nav.plans">Plans</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h4 data-i18n="footer.company">Empresa</h4>
+        <h4 data-i18n="footer.company">Company</h4>
         <ul>
-          <li><a href="index.html#equipo" data-i18n="nav.team">Equipo</a></li>
-          <li><a href="index.html#contacto" data-i18n="nav.contact">Contacto</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4 data-i18n="footer.support">Soporte</h4>
-        <ul>
-          <li><a href="#" data-i18n="footer.faq">Preguntas frecuentes</a></li>
-          <li><a href="#" data-i18n="footer.help">Ayuda</a></li>
+          <li><a href="index.html#equipo" data-i18n="nav.team">Team</a></li>
+          <li><a href="index.html#contacto" data-i18n="nav.contact">Contact</a></li>
         </ul>
       </div>
       <div class="footer-col">
         <h4 data-i18n="footer.legal">Legal</h4>
         <ul>
-          <li><a href="terminos-y-condiciones.html" data-i18n="footer.terms">Términos y condiciones</a></li>
-          <li><a href="politica-de-privacidad.html" data-i18n="footer.privacy">Política de privacidad</a></li>
+          <li><a href="terminos-y-condiciones.html" data-i18n="footer.terms">Terms and conditions</a></li>
+          <li><a href="politica-de-privacidad.html" data-i18n="footer.privacy">Privacy and security policy</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h4 data-i18n="footer.contactUs">Contáctanos</h4>
+        <h4 data-i18n="footer.contactUs">Contact us</h4>
         <ul class="contact-list">
-          <li data-i18n="footer.location">📍 Lima, Perú</li>
-          <li>✉ contacto@vigia.pe</li>
-          <li>📞 +51 999 123 456</li>
+          <li data-i18n="footer.location">📍 Lima, Peru</li>
+          <li><span aria-hidden="true">✉</span> <a href="mailto:contacto@vigia.pe">contacto@vigia.pe</a></li>
+          <li><span aria-hidden="true">📞</span> +51 999 123 456</li>
         </ul>
       </div>
     </div>
 
     <div class="footer-bottom">
       <div class="container footer-bottom-inner">
-        <span data-i18n="footer.rights">© 2026 Vigía. Todos los derechos reservados.</span>
-        <span class="right"><span class="strip-dash"></span> <span data-i18n="strip.trust">TRANSPARENCIA QUE CONSTRUYE
-            CONFIANZA</span></span>
+        <span data-i18n="footer.rights">© 2026 Vigía. All rights reserved.</span>
+        <span class="right"><span class="strip-dash"></span> <span data-i18n="strip.trust">TRANSPARENCY THAT BUILDS TRUST</span></span>
       </div>
     </div>
   </footer>
