@@ -53,7 +53,6 @@
           <span class="lang-sep" aria-hidden="true">|</span>
           <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
         </div>
-        <a href="#contacto" class="btn btn-primary btn-demo" data-i18n="header.demo">Request demo</a>
         <a href="https://vigia-frontend-8084.web.app/?v=2.1.0#/iam/sign-in" class="btn btn-outline btn-signin" data-i18n="header.signIn">Sign in</a>
         <button type="button" class="menu-toggle" id="menuToggle" data-i18n-aria-label="header.openMenu" aria-label="Open menu" aria-expanded="false">
           <span></span><span></span><span></span>
@@ -217,14 +216,6 @@
             <li data-i18n="construction.b3">Report a discrepancy with photo evidence at the moment of reception.</li>
             <li data-i18n="construction.b4">Follow each case with its history and download a PDF report.</li>
           </ul>
-          <div class="seg-case">
-            <h4 data-i18n="segments.caseLabel">Use case</h4>
-            <p data-i18n="construction.case">A truck arrives with fewer cement bags than dispatched: you record the received quantity, attach photos and the case stays documented.</p>
-          </div>
-          <div class="seg-actions">
-            <a href="#contacto" class="btn btn-primary" data-segment="CONSTRUCTION" data-i18n="header.demo">Request demo</a>
-            <a href="#planes" class="btn btn-ghost" data-i18n="hero.seePlans">See plans</a>
-          </div>
         </article>
         <article class="seg-card" id="logistica" aria-labelledby="logisticaTitle">
           <div class="seg-ico" aria-hidden="true">🚛</div>
@@ -236,14 +227,6 @@
             <li data-i18n="logistics.b3">Follow the trip with GPS positions, geofences and route deviation alerts.</li>
             <li data-i18n="logistics.b4">Answer claims with the weighing record, the guide and the trip history.</li>
           </ul>
-          <div class="seg-case">
-            <h4 data-i18n="segments.caseLabel">Use case</h4>
-            <p data-i18n="logistics.case">A site reports missing material: you review the weighing record, the delivery guide and the route to answer with evidence.</p>
-          </div>
-          <div class="seg-actions">
-            <a href="#contacto" class="btn btn-primary" data-segment="LOGISTICS" data-i18n="header.demo">Request demo</a>
-            <a href="#planes" class="btn btn-ghost" data-i18n="hero.seePlans">See plans</a>
-          </div>
         </article>
       </div>
     </div>
@@ -270,59 +253,227 @@
     </div>
   </section>
 
-  <!-- ================= PLANES ================= -->
-  <section class="section plans" id="planes">
-    <span class="deco deco-plans" aria-hidden="true"></span>
-    <div class="container">
-      <p class="eyebrow" data-i18n="plans.eyebrow">PLANS THAT DRIVE YOUR OPERATION</p>
-      <h2 class="section-title" data-i18n="plans.title">Subscription <span class="accent">plans</span></h2>
-      <p class="section-desc" data-i18n="plans.desc">Vigía offers monthly and annual plans for construction companies and logistics operations in Peru, with everything you need to control your materials from the warehouse to the site.</p>
+    <!-- ================= PLANES ================= -->
+    <section class="section plans" id="planes">
+      <span class="pricing-deco pricing-deco-1" aria-hidden="true"></span>
+      <span class="pricing-deco pricing-deco-2" aria-hidden="true"></span>
+      <span class="pricing-deco pricing-deco-3" aria-hidden="true"></span>
+      <span class="pricing-deco pricing-deco-4" aria-hidden="true"></span>
+      <span class="pricing-deco pricing-deco-5" aria-hidden="true"></span>
 
-      <div class="plan-grid">
-        <article class="plan-card">
-          <div class="plan-ico" aria-hidden="true">📊</div>
-          <h3 data-i18n="plans.monthly">Monthly Plan</h3>
-          <p class="plan-desc" data-i18n="plans.monthlyDesc">Ideal for construction companies and logistics operations that need continuous materials control.</p>
-          <p class="plan-price"><span class="cur">S/</span> <span class="amt">699</span> <span class="per" data-i18n="plans.perMonth">/ month</span></p>
-          <ul class="plan-features">
-            <li data-i18n="plans.f1">✓ Up to 10 sites</li>
-            <li data-i18n="plans.f2">✓ Up to 20 users</li>
-            <li data-i18n="plans.f3">✓ Complete materials management</li>
-            <li data-i18n="plans.f4">✓ Dispatches, transport and real-time tracking</li>
-            <li data-i18n="plans.f5">✓ Receptions and quality control</li>
-            <li data-i18n="plans.f6">✓ Advanced reports and export</li>
-            <li data-i18n="plans.f7">✓ Priority support</li>
-          </ul>
-          <a href="#contacto" class="btn btn-primary btn-block" data-plan="MONTHLY" data-i18n="plans.choose">Choose plan</a>
-        </article>
+      <div class="container">
+        <div class="pricing-heading">
+          <p class="eyebrow" data-i18n="plans.eyebrow">PLANS</p>
 
-        <article class="plan-card">
-          <div class="plan-ico" aria-hidden="true">📊</div>
-          <h3 data-i18n="plans.annual">Annual Plan</h3>
-          <p class="plan-desc" data-i18n="plans.annualDesc">The best option for companies looking for continuity and planning throughout the year.</p>
-          <p class="plan-price"><span class="cur">S/</span> <span class="amt">6,990</span> <span class="per" data-i18n="plans.perYear">/ year</span></p>
-          <ul class="plan-features">
-            <li data-i18n="plans.f1">✓ Up to 10 sites</li>
-            <li data-i18n="plans.f2">✓ Up to 20 users</li>
-            <li data-i18n="plans.f3">✓ Complete materials management</li>
-            <li data-i18n="plans.f4">✓ Dispatches, transport and real-time tracking</li>
-            <li data-i18n="plans.f5">✓ Receptions and quality control</li>
-            <li data-i18n="plans.f6">✓ Advanced reports and export</li>
-            <li data-i18n="plans.f7">✓ Priority support</li>
-          </ul>
-          <a href="#contacto" class="btn btn-primary btn-block" data-plan="ANNUAL" data-i18n="plans.choose">Choose plan</a>
-        </article>
+          <h2 class="section-title" data-i18n="plans.title">
+            Plans that adapt to your <span class="accent">operation</span>
+          </h2>
+
+          <p class="section-desc" data-i18n="plans.desc">
+            Choose a plan based on your company size. All options include
+            the complete Vigía workflow, with different capacity limits.
+          </p>
+        </div>
+
+        <div class="plan-grid">
+
+          <!-- BASIC PLAN -->
+          <article class="plan-card">
+            <div class="plan-header">
+              <div class="plan-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <rect x="3" y="14" width="4" height="7" rx="1"/>
+                  <rect x="10" y="8" width="4" height="13" rx="1"/>
+                  <rect x="17" y="3" width="4" height="18" rx="1"/>
+                </svg>
+              </div>
+              <div>
+                <h3>Basic</h3>
+                <p class="plan-desc" data-i18n="plans.basicDesc">
+                  Ideal for small teams starting to digitalize their operations.
+                </p>
+              </div>
+            </div>
+
+            <p class="plan-price">
+              <span class="cur">S/</span>
+              <span class="amt">199</span>
+              <span class="per" data-i18n="plans.perMonth">/ month</span>
+            </p>
+
+            <ul class="plan-features">
+              <li data-i18n="plans.basicUsers">Up to 5 users</li>
+              <li data-i18n="plans.basicSites">Up to 2 sites</li>
+              <li data-i18n="plans.basicDispatches">Up to 100 dispatches per month</li>
+              <li data-i18n="plans.inventory">Inventory control</li>
+              <li data-i18n="plans.transport">Transport tracking</li>
+              <li data-i18n="plans.reception">Reception and incident recording</li>
+            </ul>
+
+            <a href="#contacto" class="btn btn-primary btn-block"
+               data-plan="BASIC">
+              <span data-i18n="plans.choose">Choose plan</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- PLUS PLAN -->
+          <article class="plan-card plan-featured">
+          <span class="plan-badge">
+            <span aria-hidden="true">★</span>
+            <span data-i18n="plans.popular">Most popular</span>
+          </span>
+
+            <div class="plan-header">
+              <div class="plan-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"
+                     stroke="currentColor" stroke-width="2"
+                     stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="9" cy="7" r="3"/>
+                  <path d="M2 21v-3a7 7 0 0 1 14 0v3"/>
+                  <path d="M16 4a3 3 0 0 1 0 6"/>
+                  <path d="M17 14a6 6 0 0 1 5 6v1"/>
+                </svg>
+              </div>
+              <div>
+                <h3>Plus</h3>
+                <p class="plan-desc" data-i18n="plans.plusDesc">
+                  An intermediate option for companies managing more volume and coordination.
+                </p>
+              </div>
+            </div>
+
+            <p class="plan-price">
+              <span class="cur">S/</span>
+              <span class="amt">299</span>
+              <span class="per" data-i18n="plans.perMonth">/ month</span>
+            </p>
+
+            <ul class="plan-features">
+              <li data-i18n="plans.plusUsers">Up to 10 users</li>
+              <li data-i18n="plans.plusSites">Up to 5 sites</li>
+              <li data-i18n="plans.plusDispatches">Up to 250 dispatches per month</li>
+              <li data-i18n="plans.inventory">Inventory control</li>
+              <li data-i18n="plans.transport">Transport tracking</li>
+              <li data-i18n="plans.reception">Reception and incident recording</li>
+            </ul>
+
+            <a href="#contacto" class="btn btn-primary btn-block"
+               data-plan="PLUS">
+              <span data-i18n="plans.choose">Choose plan</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- PRO PLAN -->
+          <article class="plan-card">
+            <div class="plan-header">
+              <div class="plan-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"
+                     stroke="currentColor" stroke-width="2"
+                     stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 16 8 12c3-6 7-9 13-9 0 6-3 10-9 13Z"/>
+                  <circle cx="16" cy="8" r="2"/>
+                  <path d="m8 12-5 1 4-6 5-1M12 16l-1 5 6-4 1-5"/>
+                  <path d="M6 17c-2 0-3 2-3 4 2 0 4-1 4-3"/>
+                </svg>
+              </div>
+              <div>
+                <h3>Pro</h3>
+                <p class="plan-desc" data-i18n="plans.proDesc">
+                  Designed for larger operations with more simultaneous users.
+                </p>
+              </div>
+            </div>
+
+            <p class="plan-price">
+              <span class="cur">S/</span>
+              <span class="amt">399</span>
+              <span class="per" data-i18n="plans.perMonth">/ month</span>
+            </p>
+
+            <ul class="plan-features">
+              <li data-i18n="plans.proUsers">Up to 20 users</li>
+              <li data-i18n="plans.proSites">Up to 10 sites</li>
+              <li data-i18n="plans.proDispatches">Up to 500 dispatches per month</li>
+              <li data-i18n="plans.inventory">Inventory control</li>
+              <li data-i18n="plans.transport">Transport tracking</li>
+              <li data-i18n="plans.reception">Reception and incident recording</li>
+            </ul>
+
+            <a href="#contacto" class="btn btn-primary btn-block"
+               data-plan="PRO">
+              <span data-i18n="plans.choose">Choose plan</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+        </div>
+
+        <div class="plans-info">
+          <span class="plans-info-icon" aria-hidden="true">i</span>
+          <span data-i18n="plans.info">
+          Same features, different capacity depending on your operation size.
+        </span>
+        </div>
+
+        <ul class="plans-footer-strip">
+          <li>
+          <span class="pf-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linejoin="round">
+              <path d="m13 2-9 12h7l-1 8 10-12h-8l1-8Z"/>
+            </svg>
+          </span>
+            <div data-i18n="plans.strip1">
+              <b>Fast implementation</b>
+              <small>Start operating in a few days.</small>
+            </div>
+          </li>
+
+          <li>
+          <span class="pf-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m3 17 7-7 4 4 7-9M15 5h6v6"/>
+            </svg>
+          </span>
+            <div data-i18n="plans.strip2">
+              <b>Scalable</b>
+              <small>Grow without complications.</small>
+            </div>
+          </li>
+
+          <li>
+          <span class="pf-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+          </span>
+            <div data-i18n="plans.strip3">
+              <b>Support across Peru</b>
+              <small>We support you wherever you are.</small>
+            </div>
+          </li>
+
+          <li>
+          <span class="pf-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <ellipse cx="12" cy="5" rx="9" ry="3"/>
+              <path d="M3 5v12c0 4 18 4 18 0V5"/>
+              <path d="M3 11c0 4 18 4 18 0M3 15c0 4 18 4 18 0"/>
+            </svg>
+          </span>
+            <div data-i18n="plans.strip4">
+              <b>No hidden costs</b>
+              <small>Clear and transparent prices.</small>
+            </div>
+          </li>
+        </ul>
       </div>
-
-      <ul class="plans-footer-strip">
-        <li><span class="pf-ico" aria-hidden="true">🛡️</span><div data-i18n="plans.strip1"><b>Fast implementation</b><small>Start operating in a few days.</small></div></li>
-        <li><span class="pf-ico" aria-hidden="true">📈</span><div data-i18n="plans.strip2"><b>Scalable</b><small>Grows with your projects.</small></div></li>
-        <li><span class="pf-ico" aria-hidden="true">🎧</span><div data-i18n="plans.strip3"><b>Support across Peru</b><small>We support your operation.</small></div></li>
-        <li><span class="pf-ico" aria-hidden="true">🤝</span><div data-i18n="plans.strip4"><b>Always transparent</b><small>No hidden costs.</small></div></li>
-        <li class="strip-tag" data-i18n="plans.stripTag">WE BUILD MORE EFFICIENT OPERATIONS</li>
-      </ul>
-    </div>
-  </section>
+    </section>
 
   <!-- ================= EQUIPO ================= -->
   <section class="section team" id="equipo">
@@ -347,14 +498,6 @@
           <h3>Elías</h3>
           <p class="t-role" data-i18n="team.eliasRole">UX/UI and Frontend</p>
           <p class="t-desc" data-i18n="team.eliasDesc">Designs simple, intuitive experiences that drive adoption.</p>
-        </article>
-        <article class="t-card">
-          <div class="t-photo">
-            <img src="assets/Elizabeth.jpg" width="600" height="600" loading="lazy" alt="Photo of Elizabeth" data-i18n-alt="team.elizabethPhoto" />
-          </div>
-          <h3>Elizabeth</h3>
-          <p class="t-role" data-i18n="team.elizabethRole">Research and business</p>
-          <p class="t-desc" data-i18n="team.elizabethDesc">Analyzes the market and the needs of the sector to guide the growth of the project.</p>
         </article>
         <article class="t-card">
           <div class="t-photo">
@@ -533,8 +676,9 @@
               <label for="contactPlan" data-i18n="contact.planLabel">Plan of interest (optional)</label>
               <select id="contactPlan" name="plan" aria-describedby="contactPlanError">
                 <option value="" data-i18n="contact.planPlaceholder">No preference yet</option>
-                <option value="MONTHLY" data-i18n="plans.monthly">Monthly Plan</option>
-                <option value="ANNUAL" data-i18n="plans.annual">Annual Plan</option>
+                <option value="BASIC">Basic</option>
+                <option value="PLUS">Plus</option>
+                <option value="PRO">Pro</option>
                 <option value="CUSTOM" data-i18n="contact.planCustom">Custom</option>
               </select>
               <span id="contactPlanError" class="field-error" role="alert"></span>

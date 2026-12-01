@@ -230,26 +230,440 @@ ul, ol { list-style: none; }
 /* =========================================================
    PLANS
    ========================================================= */
-.plans { background: #FFFFFF; }
-.plan-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--sp-4); max-width: 900px; }
-.plan-card { background: var(--color-surface); border-radius: var(--radius-md); padding: var(--sp-5); border: 1px solid var(--color-border); box-shadow: var(--shadow-1); transition: box-shadow .2s ease, transform .2s ease; }
-.plan-card:hover { box-shadow: var(--shadow-2); transform: translateY(-4px); }
-.plan-ico { width: 52px; height: 52px; border-radius: 50%; background: var(--color-accent-soft); color: var(--color-primary); display: flex; align-items: center; justify-content: center; font-size: 22px; margin-bottom: var(--sp-3); }
-.plan-card h3 { color: var(--color-primary); font-size: 22px; margin-bottom: var(--sp-2); }
-.plan-desc { color: var(--color-text-2); font-size: 14px; margin-bottom: var(--sp-4); }
-.plan-price { display: flex; align-items: baseline; gap: 6px; color: var(--color-primary); margin-bottom: var(--sp-3); }
-.plan-price .cur { font-size: 20px; font-weight: 700; }
-.plan-price .amt { font-size: 44px; font-weight: 800; letter-spacing: -1px; }
-.plan-price .per { font-size: 14px; color: var(--color-text-2); }
-.plan-features { border-top: 1px solid var(--color-border); padding-top: var(--sp-3); margin-bottom: var(--sp-4); }
-.plan-features li { padding: 6px 0; color: var(--color-text); font-size: 14px; }
 
-.plans-footer-strip { display: grid; grid-template-columns: repeat(5, 1fr); gap: var(--sp-4); margin-top: var(--sp-6); padding-top: var(--sp-4); border-top: 1px solid var(--color-border); font-size: 13px; }
-.plans-footer-strip li { display: flex; gap: 10px; align-items: flex-start; }
-.pf-ico { font-size: 18px; }
-.plans-footer-strip li b { display: block; color: var(--color-primary); }
-.plans-footer-strip li small { color: var(--color-text-2); }
-.plans-footer-strip .strip-tag { align-self: center; color: var(--color-text-2); font-size: 12px; font-weight: 700; letter-spacing: 1.2px; border-left: 3px solid var(--color-accent); padding-left: var(--sp-3); }
+.plans {
+  position: relative;
+  overflow: hidden;
+  background: #f3f8fc;
+  padding: 64px 0 32px;
+}
+
+.plans .container {
+  max-width: 1480px;
+}
+
+/* Section heading */
+
+.pricing-heading {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.pricing-heading .eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 0;
+  margin-bottom: 14px;
+  color: var(--color-accent-text);
+}
+
+.pricing-heading .eyebrow::before,
+.pricing-heading .eyebrow::after {
+  content: "";
+  position: static;
+  transform: none;
+  width: 24px;
+  height: 2px;
+  background: var(--color-accent);
+  opacity: 0.7;
+}
+
+.pricing-heading .section-title {
+  font-size: clamp(30px, 3.2vw, 48px);
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--color-primary);
+  margin: 0 auto 12px;
+}
+
+.pricing-heading .section-desc {
+  max-width: 850px;
+  margin: 0 auto;
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--color-text-2);
+}
+
+/* Decorative shapes */
+
+.pricing-deco {
+  position: absolute;
+  background: var(--color-accent);
+  opacity: 0.20;
+  transform: skewX(-32deg);
+  border-radius: 4px;
+  pointer-events: none;
+}
+
+.pricing-deco-1 {
+  width: 185px;
+  height: 175px;
+  top: 8%;
+  left: -65px;
+}
+
+.pricing-deco-2 {
+  width: 65px;
+  height: 110px;
+  top: 22%;
+  left: 8%;
+}
+
+.pricing-deco-3 {
+  width: 105px;
+  height: 125px;
+  bottom: 20%;
+  left: 8%;
+}
+
+.pricing-deco-4 {
+  width: 105px;
+  height: 100px;
+  top: 13%;
+  right: 8%;
+}
+
+.pricing-deco-5 {
+  width: 170px;
+  height: 195px;
+  top: 23%;
+  right: -20px;
+}
+
+/* Pricing grid */
+
+.plans .plan-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  max-width: 1160px;
+  margin: 0 auto;
+  align-items: stretch;
+}
+
+.plan-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 34px 28px 18px;
+  box-shadow: 0 5px 25px rgba(20, 39, 63, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.plan-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-2);
+}
+
+.plan-featured {
+  border: 1.5px solid var(--color-accent);
+  background: #fffcf2;
+}
+
+.plan-badge {
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 14px;
+  border-radius: 30px;
+  background: #fff0d2;
+  color: var(--color-accent-text);
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* Plan header */
+
+.plan-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  min-height: 108px;
+}
+
+.plan-ico {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #fff3dc;
+  color: var(--color-accent-2);
+}
+
+.plan-ico svg {
+  width: 30px;
+  height: 30px;
+}
+
+.plan-card h3 {
+  color: var(--color-primary);
+  font-size: 23px;
+  font-weight: 800;
+  margin: 4px 0;
+}
+
+.plan-desc {
+  color: var(--color-text-2);
+  font-size: 14px;
+  line-height: 1.45;
+  margin: 0;
+}
+
+/* Plan price */
+
+.plan-price {
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+  margin: 10px 0 14px;
+  color: var(--color-primary);
+}
+
+.plan-price .cur,
+.plan-price .amt {
+  font-size: 42px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+}
+
+.plan-price .per {
+  color: var(--color-text-2);
+  font-size: 16px;
+  margin-left: 3px;
+}
+
+/* Plan features */
+
+.plan-features {
+  border-top: 1px solid var(--color-border);
+  padding-top: 12px;
+  margin-bottom: 20px;
+  flex: 1;
+}
+
+.plan-features li {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 5px 0;
+  color: var(--color-text);
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.plan-features li::before {
+  content: "✓";
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 19px;
+  height: 19px;
+  border: 1.8px solid var(--color-accent-2);
+  border-radius: 50%;
+  color: var(--color-accent-text);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+/* Choose plan button */
+
+.plan-card .btn-primary {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 46px;
+  background: #ffa51c;
+  color: var(--color-primary);
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 800;
+  margin-top: auto;
+}
+
+.plan-card .btn-primary:hover {
+  background: #ed9610;
+}
+
+.plan-card .btn-primary span[aria-hidden="true"] {
+  font-size: 20px;
+}
+
+/* Information message */
+
+.plans-info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: fit-content;
+  max-width: 100%;
+  margin: 14px auto 10px;
+  padding: 9px 20px;
+  border-radius: 30px;
+  background: #eaf2f8;
+  color: var(--color-text-2);
+  font-size: 13px;
+  text-align: center;
+}
+
+.plans-info-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 17px;
+  height: 17px;
+  border: 1.5px solid currentColor;
+  border-radius: 50%;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* Additional benefits */
+
+.plans .plans-footer-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0;
+  background: #ffffff;
+  border: 1px solid #f0f3f7;
+  border-radius: 16px;
+  padding: 16px 10px;
+  margin: 0 auto;
+  font-size: 13px;
+}
+
+.plans-footer-strip li {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 0 16px;
+  border-right: 1px solid var(--color-border);
+}
+
+.plans-footer-strip li:last-child {
+  border-right: none;
+}
+
+.plans-footer-strip .pf-ico {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #fff3dc;
+  color: var(--color-accent-2);
+}
+
+.pf-ico svg {
+  width: 25px;
+  height: 25px;
+}
+
+.plans-footer-strip li b {
+  display: block;
+  color: var(--color-primary);
+  font-size: 13px;
+}
+
+.plans-footer-strip li small {
+  display: block;
+  font-size: 12px;
+  color: var(--color-text-2);
+}
+
+/* Responsive pricing */
+
+@media (max-width: 1050px) {
+  .plans .plan-card {
+    padding: 34px 20px 20px;
+  }
+
+  .plans .plan-header {
+    gap: 12px;
+    min-height: 130px;
+  }
+
+  .plans .plan-ico {
+    width: 46px;
+    height: 46px;
+  }
+
+  .plans .plans-footer-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .plans-footer-strip li {
+    justify-content: flex-start;
+    border: none;
+  }
+}
+
+@media (max-width: 850px) {
+  .plans .plan-grid {
+    grid-template-columns: 1fr;
+    max-width: 480px;
+    gap: 22px;
+  }
+
+  .plans .plan-header {
+    min-height: auto;
+    margin-bottom: 14px;
+  }
+
+  .plans .plan-card {
+    padding: 34px 26px 24px;
+  }
+
+  .pricing-heading .section-desc {
+    font-size: 15px;
+  }
+
+  .pricing-deco {
+    opacity: 0.12;
+  }
+}
+
+@media (max-width: 560px) {
+  .plans {
+    padding: 48px 0 24px;
+  }
+
+  .plans .plans-footer-strip {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .plans-info {
+    border-radius: 12px;
+  }
+
+  .pricing-deco {
+    display: none;
+  }
+}
 
 /* =========================================================
    TEAM
@@ -259,7 +673,14 @@ ul, ol { list-style: none; }
 .team-tag { display: flex; align-items: center; gap: var(--sp-3); border-left: 3px solid var(--color-accent); padding-left: var(--sp-3); color: var(--color-text-2); font-size: 12px; font-weight: 700; letter-spacing: 1.2px; }
 .team-tag-ico { font-size: 26px; }
 
-.team-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: var(--sp-3); }
+.team-grid { display: grid; .team-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--sp-3);
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+} gap: var(--sp-3); }
 .t-card { background: var(--color-surface); border-radius: var(--radius-md); padding: var(--sp-4); box-shadow: var(--shadow-1); border: 1px solid var(--color-border); text-align: left; }
 .t-photo { width: 100%; aspect-ratio: 1 / 1; background: var(--color-bg); border-radius: var(--radius-sm); overflow: hidden; display: flex; align-items: center; justify-content: center; margin-bottom: var(--sp-3); border: 1px solid var(--color-border); }
 .t-photo img { width: 100%; height: 100%; object-fit: cover; }
@@ -340,7 +761,7 @@ html[lang="es"] [data-lang-block="en"], html[lang="en"] [data-lang-block="es"] {
 @media (max-width: 960px) {
   .hero-inner { grid-template-columns: 1fr; }
   .team-head { flex-direction: column; align-items: flex-start; }
-  .team-grid { grid-template-columns: repeat(3, 1fr); }
+  .team-grid { grid-template-columns: repeat(2, 1fr); }
   .plans-footer-strip { grid-template-columns: repeat(2, 1fr); }
   .footer-inner { grid-template-columns: 1fr 1fr; }
   .steps { justify-content: center; }
@@ -921,4 +1342,44 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
+}
+
+/* Team grid correction */
+
+#equipo .team-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  max-width: 1100px;
+  margin: 40px auto 0;
+}
+
+#equipo .t-card {
+  width: 100%;
+  min-width: 0;
+}
+
+#equipo .t-photo {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+}
+
+#equipo .t-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 900px) {
+  #equipo .team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  #equipo .team-grid {
+    grid-template-columns: 1fr;
+  }
 }
