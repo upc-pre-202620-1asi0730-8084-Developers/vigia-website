@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.3.0] - 2026-11-30
+
+- Replace the monthly and annual plans with the Basic, Plus and Pro subscription plans, with a redesigned pricing section.
+- Include the plan selected from the pricing section as a note in the contact request message.
+
 ## [1.2.0] - 2026-11-30
 
 - Update the About the Team video.
