@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.3.1] - 2026-12-01
+
+- Group the stylesheet, scripts and images into `assets/css`, `assets/js` and `assets/images`.
+- Remove two duplicate team photos that no page used.
+
 ## [1.3.0] - 2026-11-30
 
 - Replace the monthly and annual plans with the Basic, Plus and Pro subscription plans, with a redesigned pricing section.
