@@ -191,9 +191,14 @@
       });
     });
 
-    // The API accepts STARTER, PRO, ENTERPRISE or CUSTOM as plan codes. The page sells a
-    // monthly and an annual plan, so those two travel as a line at the end of the message.
-    var PLAN_NOTES = { MONTHLY: 'contact.planMonthlyNote', ANNUAL: 'contact.planAnnualNote' };
+    // New pricing plans are included in the contact message
+// to maintain compatibility with the current API.
+
+    var PLAN_NOTES = {
+      BASIC: 'contact.planBasicNote',
+      PLUS: 'contact.planPlusNote',
+      PRO: 'contact.planProNote'
+    };
 
     function newUuid() {
       if (window.crypto && typeof window.crypto.randomUUID === 'function') return window.crypto.randomUUID();
